@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mangueras Turman</title>
-<meta name="claude:search" content="Sitio web de Mangueras Turman, tienda de mangueras hidráulicas e industriales. Muestra su catálogo de mangueras, acoples y adaptadores hidráulicos, conexiones de bronce y gazas con referencias y medidas, con buscador y filtros, y un formulario que arma una consulta por WhatsApp. Diseño grafito y naranja con fotos de producto, al estilo de un catálogo de ferretería industrial.">
+<title>Turman · Baterías y mangueras</title>
+<meta name="claude:search" content="Sitio web de Turman: baterías TURMAN para autos, SUV, trabajo pesado y AGM con fichas técnicas descargables, y mangueras hidráulicas e industriales. Muestra el catálogo de baterías y de mangueras, acoples y adaptadores hidráulicos, conexiones de bronce y gazas con referencias y medidas, con buscador y filtros, y un formulario que arma una consulta por WhatsApp. Diseño negro y rojo con fotos de producto y videos, al estilo de un catálogo de ferretería industrial.">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#141518);--ink:light-dark(#16171a,#f2f2f3);--mut:light-dark(#555a62,#a9aeb6);
---or:#fe6100;--or2:light-dark(#c74a00,#ff8a40);--dk:#17181b;--dk2:#222429;--pale:light-dark(#f4f3f1,#1d1f23);
+--or:#ef3a1d;--or2:light-dark(#c42a10,#ff7a52);--dk:#120c0c;--dk2:#221717;--red:#7a110c;--pale:light-dark(#f4f3f1,#1d1f23);
 --line:light-dark(#e4e2de,#2c2f35)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ p{margin:0 0 1em;max-width:62ch}
 .wrap{max-width:1240px;margin:0 auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:800;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
 :focus-visible{outline:3px solid var(--or);outline-offset:2px}
-.bo{background:var(--or);color:#fff}.bo:hover{background:#e55700}
+.bo{background:var(--or);color:#fff}.bo:hover{background:#d22e12}
 .bl{border-color:#ffffff66;color:#fff}.bl:hover{border-color:#fff}
 .bd{background:var(--dk);color:#fff}
 .wa svg{width:20px;height:20px;fill:currentColor}
@@ -74,7 +74,7 @@ nav .btn{min-height:42px;padding:0 16px;font-size:15px}
 .head{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;align-items:end;margin-bottom:24px}
 .head p{color:var(--mut);margin:0}
 .tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
-.tools input{flex:1 1 260px;font:16px Archivo,system-ui,sans-serif;min-height:48px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--pale);color:var(--ink)}
+.tools input{flex:1 1 340px;font:16px Archivo,system-ui,sans-serif;min-height:48px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--pale);color:var(--ink)}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips button{font:700 15px Archivo,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
@@ -126,6 +126,73 @@ textarea{min-height:110px;resize:vertical}
 footer{background:var(--dk);color:#b9bcc2;padding-block:28px;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;align-items:center}
 footer img{height:36px;width:auto}
+
+/* baterias */
+.bh{background:radial-gradient(120% 90% at 85% 40%,#a3150d 0%,#4a0c08 45%,var(--dk) 80%);color:#fff;padding-top:clamp(32px,5vw,64px);padding-bottom:0;overflow:hidden}
+.bh .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:end}
+.bh .txt{padding-bottom:clamp(32px,5vw,72px)}
+.bh p{font-size:18px;color:#f1d9d5}
+.wm{font:900 clamp(15px,1.6vw,18px)/1 Montserrat,Archivo,sans-serif;color:#fff;margin-bottom:14px}
+.wm b{display:block;font-size:clamp(44px,6.5vw,76px);letter-spacing:.01em;margin-top:4px}
+.wm b i{font-style:normal;color:var(--or)}
+.wm small{display:block;font:800 13px Archivo,sans-serif;color:#f4b7ab;margin-top:8px}
+.bh h1{font-size:clamp(30px,4.2vw,46px)}
+.bh .gama img{width:100%;height:auto}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.kpi li{border-top:2px solid var(--or);padding-top:8px;font:800 22px/1.1 Archivo,sans-serif}
+.kpi small{display:block;font-size:13px;font-weight:600;color:#e7b3a9;margin-top:4px}
+@media(max-width:860px){.bh .wrap{grid-template-columns:minmax(0,1fr)}.bh .txt{padding-bottom:0}}
+@media(max-width:480px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.bat{background:var(--pale);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.bat .th{background:#fff;border-radius:10px;aspect-ratio:4/3;display:grid;place-items:center;padding:8px;position:relative}
+.bat .th img{height:100%;width:100%;object-fit:contain}
+.bat .no{position:absolute;top:8px;left:8px;background:var(--dk);color:#fff;font:800 13px Archivo;border-radius:6px;padding:2px 8px}
+.bat .tp{position:absolute;top:8px;right:8px;background:var(--or);color:#fff;font:800 12.5px Archivo;border-radius:6px;padding:2px 8px}
+.bat h3{font:900 24px/1.05 Montserrat,Archivo,sans-serif}
+.bat .cd{font-size:13.5px;color:var(--mut);font-weight:600}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.big div{background:var(--bg);border-radius:8px;padding:8px;text-align:center;font:800 19px/1.1 Archivo}
+.big small{display:block;font-size:12.5px;color:var(--mut);font-weight:600;margin-top:2px}
+.sp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:14.5px;margin:0}
+.sp dt{color:var(--mut)}.sp dd{margin:0;font-weight:700}
+.bat p{font-size:14.5px;color:var(--mut);margin:0}
+.ba{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.ba .btn{min-height:44px;padding:0 14px;font-size:14.5px;flex:1 1 auto}
+.bt{border-color:var(--line);color:var(--ink);background:transparent}
+.bt:hover{border-color:var(--or)}
+select.so{width:auto;min-height:48px}
+.dl{display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;margin:-6px 0 22px;font-size:15px}
+.dl a{font-weight:800;color:var(--or2)}
+.visor{background:var(--dk);color:#fff}
+.visor .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.visor p{color:#d8c9c6}
+.eyes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.eyes div{background:var(--dk2);border-radius:14px;padding:16px;text-align:center}
+.eyes i{display:block;width:64px;height:64px;border-radius:50%;margin:0 auto 10px;box-shadow:inset -6px -8px 14px #0008,inset 4px 5px 10px #fff5}
+.eyes b{display:block;font-size:17px}
+.eyes span{font-size:14px;color:#cdbebb}
+.gl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gl li{background:var(--dk2);border-radius:12px;padding:12px 14px;font-size:14.5px;color:#d8c9c6}
+.gl b{display:block;color:#fff;font-size:15.5px}
+@media(max-width:860px){.visor .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.gl{grid-template-columns:minmax(0,1fr)}}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.reel figure{flex:0 0 auto;width:clamp(170px,22vw,230px);margin:0;scroll-snap-align:start}
+.reel video,.reel img{width:100%;border-radius:14px;background:#000;display:block}
+.reel video{aspect-ratio:9/21;object-fit:cover}
+.reel figcaption{font-weight:700;font-size:15px;margin-top:8px}
+.posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.posts img{border-radius:12px;width:100%}
+@media(max-width:760px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.warn{background:var(--pale);border-left:4px solid var(--or);border-radius:10px;padding:14px 18px;margin-top:24px;font-size:15px}
+.warn p{margin:0}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(560px,94vw);width:100%;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#000b}
+dialog img{width:100%;height:auto}
+dialog .bar{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:12px;flex-wrap:wrap}
+dialog .bar b{font-size:17px}
+.sec2{background:var(--pale)}
 </style>
 </head>
 <body>
@@ -133,12 +200,13 @@ footer img{height:36px;width:auto}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Mangueras Turman, inicio">
+    <a class="brand" href="#inicio" aria-label="Turman, inicio">
       <img src="img/logo-blanco.png" alt="" width="34" height="42">
-      <span><b>TURMAN</b><small>Mangueras hidráulicas e industriales</small></span>
+      <span><b>TURMAN</b><small>Baterías y mangueras</small></span>
     </a>
     <ul>
-      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#baterias">Baterías</a></li>
+      <li><a href="#catalogo">Mangueras</a></li>
       <li><a href="#marcas">Marcas</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
@@ -146,10 +214,92 @@ footer img{height:36px;width:auto}
   </div>
 </nav>
 
-<header class="band hero" id="inicio">
+<header class="band bh" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <div class="wm">BATERÍAS<b>TURM<i>A</i>N</b><small>Tecnología japonesa aplicada al rendimiento</small></div>
+      <h1>Energía que impulsa tu camino</h1>
+      <p>Baterías TURMAN para automóviles, SUV y 4x4, trabajo pesado y vehículos con altas demandas eléctricas. Potencia de arranque, resistencia para el uso diario y una amplia variedad de modelos.</p>
+      <div class="acts">
+        <a class="btn bo" href="#baterias">Ver las 22 baterías</a>
+        <a class="btn bl" href="baterias/Catalogo-Baterias-Turman-2026.pdf" download>Catálogo 2026 (PDF)</a>
+      </div>
+      <ul class="kpi">
+        <li>22<small>modelos</small></li>
+        <li>36–220 Ah<small>capacidad</small></li>
+        <li>360–1400<small>CCA de arranque</small></li>
+        <li>4 líneas<small>incluida AGM</small></li>
+      </ul>
+    </div>
+    <div class="gama"><img src="baterias/media/gama.webp" alt="Gama de baterías TURMAN: N200, N150, 31TP, NX120Z, NX120ZL, 56618, 42/70ZL y NS40Z" width="1100" height="901"></div>
+  </div>
+</header>
+
+<section class="band" id="baterias">
+  <div class="wrap">
+    <div class="head">
+      <h2>Catálogo de baterías 2026</h2>
+      <p>Especificaciones del catálogo oficial y ficha técnica de cada modelo.</p>
+    </div>
+    <div class="dl"><a href="baterias/Catalogo-Baterias-Turman-2026.pdf" download>Descargar catálogo completo (PDF, 1,6 MB)</a><span>Las fichas técnicas se abren desde cada batería.</span></div>
+    <div class="tools">
+      <input id="bq" type="search" placeholder="Buscar modelo, BCI o código (ej. N50, 24, AGM, 59-20-D31R)" aria-label="Buscar baterías" autocomplete="off">
+      <select id="bo" class="so" aria-label="Ordenar baterías"><option value="n">Orden del catálogo</option><option value="cca">Mayor arranque (CCA)</option><option value="ah">Mayor capacidad (Ah)</option></select>
+      <div class="chips" id="bchips" role="group" aria-label="Filtrar por línea"></div>
+    </div>
+    <p id="bcount" aria-live="polite"></p>
+    <div class="bgrid" id="bgrid"></div>
+    <div class="warn"><p><b>Selección correcta.</b> La compatibilidad final depende del vehículo, tamaño, polaridad, terminal y requerimientos eléctricos. Verifique siempre la aplicación antes de instalar o consulte con nuestros asesores.</p></div>
+  </div>
+</section>
+
+<section class="band visor" id="guia">
   <div class="wrap">
     <div>
-      <h1>Mangueras hidráulicas e industriales en La Trinidad, Alajuela</h1>
+      <h2>Ojo visor</h2>
+      <p>Indicador visual del estado de la batería, disponible en varios modelos.</p>
+      <div class="eyes">
+        <div><i style="background:radial-gradient(circle at 40% 35%,#6dff9a,#0c8a3a 70%)"></i><b>OK</b><span>Batería con carga óptima.</span></div>
+        <div><i style="background:radial-gradient(circle at 40% 35%,#555,#0a0a0a 70%)"></i><b>Charge</b><span>La batería necesita recarga.</span></div>
+        <div><i style="background:radial-gradient(circle at 40% 35%,#fff,#b9b9b9 70%)"></i><b>Replace</b><span>Bajo nivel de electrolito o posible falla.</span></div>
+      </div>
+    </div>
+    <div>
+      <h2>Cómo leer las especificaciones</h2>
+      <ul class="gl">
+        <li><b>BCI</b>Tamaño y formato de la batería según su aplicación.</li>
+        <li><b>Voltaje</b>Tensión nominal de funcionamiento.</li>
+        <li><b>Capacidad (Ah)</b>Energía que la batería puede almacenar y suministrar.</li>
+        <li><b>CCA</b>Corriente disponible para arrancar a baja temperatura.</li>
+        <li><b>Polaridad</b>Posición de los terminales positivo y negativo.</li>
+        <li><b>Capacidad de reserva</b>Minutos que entrega 25 A manteniendo al menos 10,5 V.</li>
+        <li><b>Terminal</b>Tipo de conexión de la batería.</li>
+        <li><b>Dimensiones</b>Largo × ancho × alto, en milímetros.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band sec2" id="camino">
+  <div class="wrap">
+    <div class="head">
+      <h2>Para cada camino</h2>
+      <p>Carretera, construcción, transporte, ciudad y campo.</p>
+    </div>
+    <div class="reel" id="reel"></div>
+    <div class="posts">
+      <img src="baterias/media/post-n50z.webp" alt="Batería TURMAN N50Z, 12 V, 50 Ah, 550 CCA" loading="lazy" width="720" height="720">
+      <img src="baterias/media/post-n50zl.webp" alt="Batería TURMAN N50ZL 600 CCA, 12 V, 65 Ah" loading="lazy" width="720" height="720">
+      <img src="baterias/media/post-nx120z.webp" alt="Batería TURMAN NX120Z, 12 V, 80 Ah, 700 CCA" loading="lazy" width="720" height="720">
+      <img src="baterias/media/post-nx120zl.webp" alt="Batería TURMAN NX120ZL, 12 V, 80 Ah, 700 CCA" loading="lazy" width="720" height="720">
+    </div>
+  </div>
+</section>
+
+<header class="band hero" id="mangueras">
+  <div class="wrap">
+    <div>
+      <h2>Mangueras hidráulicas e industriales en La Trinidad, Alajuela</h2>
       <p>Mangueras, acoples y adaptadores hidráulicos, conexiones de bronce y gazas para maquinaria, transporte, taller e industria. Consulte medidas y referencias en nuestro catálogo y cotice por WhatsApp.</p>
       <div class="acts">
         <a class="btn bo wa" href="https://wa.me/50670729739"><svg><use href="#wa"/></svg>Cotizar por WhatsApp</a>
@@ -172,7 +322,7 @@ footer img{height:36px;width:auto}
 <section class="band" id="catalogo">
   <div class="wrap">
     <div class="head">
-      <h2>Catálogo de productos</h2>
+      <h2>Catálogo de mangueras y conexiones</h2>
       <p>Referencias y medidas de nuestros catálogos. Consulte disponibilidad y precio por WhatsApp.</p>
     </div>
     <div class="tools">
@@ -194,7 +344,7 @@ footer img{height:36px;width:auto}
         <li><b>Mangueras</b><span>Jason Industrial</span></li>
         <li><b>Lubricantes</b><span>Repsol, Mannol</span></li>
         <li><b>Repuestos</b><span>Goodyear, Falko Parts</span></li>
-        <li><b>Baterías</b><span>Full Power</span></li>
+        <li><b>Baterías</b><span>TURMAN, Full Power</span></li>
       </ul>
     </div>
     <div class="pic" style="aspect-ratio:1024/560"><img src="img/lubricantes.webp" alt="Batería Full Power, fajas Goodyear y aceites hidráulicos Mannol y Repsol" width="1024" height="560" loading="lazy"></div>
@@ -205,7 +355,7 @@ footer img{height:36px;width:auto}
   <div class="wrap">
     <div>
       <h2>Cotice su pedido</h2>
-      <p>Indíquenos el producto, la medida y la cantidad. Le respondemos por WhatsApp con precio y disponibilidad.</p>
+      <p>Indíquenos la batería o el producto, la medida y la cantidad. Le respondemos por WhatsApp con precio y disponibilidad.</p>
       <ul class="info">
         <li><b>WhatsApp</b><span><a href="https://wa.me/50670729739">+506 7072-9739</a></span></li>
         <li><b>Instagram</b><span><a href="https://www.instagram.com/manguerasturman/">@manguerasturman</a></span></li>
@@ -218,7 +368,7 @@ footer img{height:36px;width:auto}
       <label class="full">Producto
         <select id="prod" name="producto"><option value="">Seleccione un producto</option></select>
       </label>
-      <label>Medida<input id="med" name="medida" placeholder="Ej.: 1/2&quot;"></label>
+      <label>Medida o vehículo<input id="med" name="medida" placeholder="Ej.: 1/2&quot; o Toyota Hilux 2018"></label>
       <label>Cantidad<input id="cant" name="cantidad" inputmode="numeric" placeholder="Ej.: 10"></label>
       <label class="full">Detalle<textarea id="msg" name="detalle" placeholder="Largo de manguera, tipo de rosca, uso, etc."></textarea></label>
       <button class="btn bo full" type="submit">Preparar mensaje de WhatsApp</button>
@@ -233,12 +383,39 @@ footer img{height:36px;width:auto}
 <footer>
   <div class="wrap">
     <a class="brand" href="#inicio"><img src="img/logo-blanco.png" alt="" width="29" height="36"><b style="color:#fff">TURMAN</b></a>
-    <span>Mangueras hidráulicas e industriales · La Trinidad, Alajuela, Costa Rica</span>
+    <span>Baterías TURMAN · Mangueras hidráulicas e industriales · La Trinidad, Alajuela, Costa Rica</span>
     <a href="https://www.instagram.com/manguerasturman/">@manguerasturman</a>
   </div>
 </footer>
+<dialog id="dlg" aria-label="Ficha técnica"><div class="bar"><b id="dt"></b><span style="display:flex;gap:8px"><a id="dp" class="btn bo" href="#" download>Descargar PDF</a><button class="btn bt" id="dc" type="button">Cerrar</button></span></div><img id="di" alt=""></dialog>
 <script>
-const DATA=[{"c":"con","n":"Unión tee de compresión","i":"img/union-tee-de-compresion.webp","h":["Referencia","Medidas"],"r":[["UNION TEE DE COMPRESION 64","1/8\""],["UNION TEE DE COMPRESION 65","3/16\""],["UNION TEE DE COMPRESION 66","1/4\""],["UNION TEE DE COMPRESION 67","5/16\""],["UNION TEE DE COMPRESION 68","3/8\""],["UNION TEE DE COMPRESION 69","1/2\""],["UNION TEE DE COMPRESION 70","5/8\""]]},{"c":"con","n":"Unión tee de compresión macho 72","i":"img/union-tee-de-compresion-macho-72.webp","h":["Referencia","Medidas"],"r":[["UNION TEE DE COMPRES MACHO 72","1/4\"-1/8\""],["UNION TEE DE COMPRES MACHO 72","1/4\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","5/16\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","3/8\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","3/8\""],["UNION TEE DE COMPRES MACHO 72","1/2\""]]},{"c":"con","n":"Unión manguera KFRM","i":"img/union-manguera-kfrm.webp","h":["Referencia","Medidas"],"r":[["UNION MANGUERA KFRM","1/8\""],["3913-3","3/16\""],["3913-4","1/4\""],["3913-5","5/16\""],["3913-6","3/8\""],["3913-8","1/2\""]]},{"c":"con","n":"Tee hembra 311F","i":"img/tee-hembra-311f.webp","h":["Referencia","Medidas"],"r":[["TEE HEMBRA 311F","1/8\""],["TEE HEMBRA 311F","1/4\""],["TEE HEMBRA 311F","3/8\""],["TEE HEMBRA 311F","1/2\""]]},{"c":"con","n":"Tapón macho NPT hexagonal","i":"img/tapon-macho-npt-hexagonal.webp","h":["Referencia","Medidas"],"r":[["TAPON MACHO NPT HEXAGONAL","1/8\""],["TAPON MACHO NPT HEXAGONAL","1/4\""],["TAPON MACHO NPT HEXAGONAL","3/8\""],["TAPON MACHO NPT HEXAGONAL","1/2\""],["TAPON MACHO NPT HEXAGONAL","3/4\""]]},{"c":"con","n":"Tapón macho cabeza cuadrada","i":"img/tapon-macho-cabeza-cuadrada.webp","h":["Referencia","Medidas"],"r":[["TAPON MACHO CABEZA CUADRADA","1/8\""],["TAPON MACHO CABEZA CUADRADA","1/4\""],["TAPON MACHO CABEZA CUADRADA","3/8\""],["TAPON MACHO CABEZA CUADRADA","1/2\""],["TAPON MACHO CABEZA CUADRADA","3/4\""]]},{"c":"con","n":"Niple hexágono","i":"img/niple-hexagono.webp","h":["Referencia","Medidas"],"r":[["NIPLE HEXAGONO 306","1/8\"-1/8\""],["NIPLE HEXAGONO 307","1/4\"-1/8\""],["NIPLE HEXAGONO 308","1/4\"-1/4\""],["NIPLE HEXAGONO 309","3/8\"-1/8\""],["NIPLE HEXAGONO 310","3/8\"-1/4\""],["NIPLE HEXAGONO 311","3/8\"-3/8\""],["NIPLE HEXAGONO 312","1/2\"-1/4\""],["NIPLE HEXAGONO 313","1/2\"-3/8\""],["NIPLE HEXAGONO 314","1/2\"-1/2\""]]},{"c":"con","n":"Macho manguera KFPS","i":"img/macho-manguera-kfps.webp","h":["Referencia","Medidas"],"r":[["MACHO MANGUERA KFPS","1/4\"-1/8\""],["MACHO MANGUERA KFPS","1/4\"-1/4\""],["MACHO MANGUERA KFPS","1/4\"-3/8\""],["MACHO MANGUERA KFPS","1/4\"-1/2\""],["MACHO MANGUERA KFPS","5/16\"-1/8\""],["MACHO MANGUERA KFPS","5/16\"-1/4\""],["MACHO MANGUERA KFPS","5/16\"-3/8\""],["MACHO MANGUERA KFPS","3/8\"-1/8\""],["MACHO MANGUERA KFPS","3/8\"-1/4\""],["MACHO MANGUERA KFPS","3/8\"-3/8\""],["MACHO MANGUERA KFPS","3/8\"-1/2\""],["MACHO MANGUERA KFPS","1/2\"-1/4\""],["MACHO MANGUERA KFPS","1/2\"-3/8\""],["MACHO MANGUERA KFPS","1/2\"-1/2\""],["MACHO MANGUERA KFPS","1/2\"-3/4\""],["MACHO MANGUERA KFPS","5/8\"-3/8\""]]},{"c":"con","n":"Codo hembra 309F","i":"img/codo-hembra-309f.webp","h":["Referencia","Medidas"],"r":[["CODO HEMBRA 309F","1/8\""],["CODO HEMBRA 309F","1/4\""],["CODO HEMBRA 309F","3/8\""],["CODO HEMBRA 309F","1/2\""]]},{"c":"con","n":"Codo 90° unión compresión 69","i":"img/codo-90-union-compresion-69.webp","h":["Referencia","Medidas"],"r":[["CODO 90° UNION COMP 69","1/8\"-1/8\""],["CODO 90° UNION COMP 69","3/16\"-1/8\""],["CODO 90° UNION COMP 69","1/4\"-1/8\""],["CODO 90° UNION COMP 69","1/4\"-1/4\""],["CODO 90° UNION COMP 69","1/4\"-3/8\""],["CODO 90° UNION COMP 69","1/4\"-1/2\""],["CODO 90° UNION COMP 69","5/16\"-1/8\""],["CODO 90° UNION COMP 69","5/16\"-1/4\""],["CODO 90° UNION COMP 69","3/8\"-1/8\""],["CODO 90° UNION COMP 69","3/8\"-1/4\""],["CODO 90° UNION COMP 69","3/8\"-3/8\""],["CODO 90° UNION COMP 69","3/8\"-1/2\""],["CODO 90° UNION COMP 69","1/2\"-1/4\""],["CODO 90° UNION COMP 69","1/2\"-3/8\""],["CODO 90° UNION COMP 69","1/2\"-1/2\""]]},{"c":"con","n":"Codo 90° niple","i":"img/codo-90-niple.webp","h":["Referencia","Medidas"],"r":[["CODO 90° NIPLE","1/8\""],["CODO 90° NIPLE","1/4\""],["CODO 90° NIPLE","3/8\""],["CODO 90° NIPLE","1/2\""]]},{"c":"con","n":"Centro para manguera","i":"img/centro-para-manguera.webp","h":["Referencia","Medidas"],"r":[["CENTRO PARA MANGUERA","3/16\""],["CENTRO PARA MANGUERA","1/4\""],["CENTRO PARA MANGUERA","5/16\""],["CENTRO PARA MANGUERA","3/8\""],["CENTRO PARA MANGUERA","1/2\""],["CENTRO PARA MANGUERA","5/8\""],["CENTRO PARA MANGUERA","3/4\""]]},{"c":"con","n":"Adaptador T macho hembra","i":"img/adaptador-t-macho-hembra.webp","h":["Referencia","Medidas"],"r":[["ADAP. T MACHO HEMBRA 127","1/4"],["ADAP. T MACHO HEMBRA 128","3/8"],["ADAP. T MACHO HEMBRA 129","1/2"]]},{"c":"con","n":"Adaptador macho–hembra","i":"img/adaptador-machohembra.webp","h":["Referencia","Medidas"],"r":[["ADAPTADOR MACHO-HEMBRA 102","1/8\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 103","1/4\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 104","1/4\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 105","3/8\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 106","3/8\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 107","3/8\"-3/8\""],["ADAPTADOR MACHO-HEMBRA 108","3/8\"-1/2\""],["ADAPTADOR MACHO-HEMBRA 109","1/2\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 110","1/2\"-3/8\""],["ADAPTADOR MACHO-HEMBRA 111","1/2\"-1/2\""]]},{"c":"con","n":"Adaptador de compresión M–NPT","i":"img/adaptador-de-compresion-mnpt.webp","h":["Referencia","Medidas"],"r":[["ADAP. DE COMP M-NPT 68","1/8\"-1/8\""],["ADAP. DE COMP M-NPT 69","3/16\"-1/8\""],["ADAP. DE COMP M-NPT 70","1/4\"-1/8\""],["ADAP. DE COMP M-NPT 71","1/4\"-1/4\""],["ADAP. DE COMP M-NPT 72","1/4\"-3/8\""],["ADAP. DE COMP M-NPT 73","1/4\"-1/2\""],["ADAP. DE COMP M-NPT 74","5/16\"-1/8\""],["ADAP. DE COMP M-NPT 75","5/16\"-1/4\""],["ADAP. DE COMP M-NPT 76","3/8\"-1/8\""],["ADAP. DE COMP M-NPT 77","3/8\"-1/4\""],["ADAP. DE COMP M-NPT 78","3/8\"-3/8\""],["ADAP. DE COMP M-NPT 79","3/8\"-1/2\""],["ADAP. DE COMP M-NPT 80","1/2\"-1/4\""],["ADAP. DE COMP M-NPT 81","1/2\"-3/8\""],["ADAP. DE COMP M-NPT 82","1/2\"-1/2\""],["ADAP. DE COMP M-NPT 83","5/8\"-3/8\""],["ADAP. DE COMP M-NPT 84","5/8\"-1/2\""]]},{"c":"con","n":"Adaptador de compresión H–NPT","i":"img/adaptador-de-compresion-hnpt.webp","h":["Referencia","Medidas"],"r":[["ADAP DE COMP H-NPT 66","1/8\"-1/8\""],["ADAP DE COMP H-NPT 67","3/16\"-1/8\""],["ADAP DE COMP H-NPT 68","1/4\"-1/8\""],["ADAP DE COMP H-NPT 69","1/4\"-1/4\""],["ADAP DE COMP H-NPT 70","1/4\"-3/8\""],["ADAP DE COMP H-NPT 71","1/4\"-1/2\""],["ADAP DE COMP H-NPT 72","5/16\"-1/8\""],["ADAP DE COMP H-NPT 73","5/16\"-1/4\""],["ADAP DE COMP H-NPT 74","3/8\"-1/8\""],["ADAP DE COMP H-NPT 75","3/8\"-1/4\""],["ADAP DE COMP H-NPT 76","3/8\"-3/8\""],["ADAP DE COMP H-NPT 77","3/8\"-1/2\""],["ADAP DE COMP H-NPT 78","1/2\"-1/4\""],["ADAP DE COMP H-NPT 79","1/2\"-3/8\""],["ADAP DE COMP H-NPT 80","1/2\"-1/2\""],["ADAP DE COMP H-NPT 81","5/8\"-3/8\""],["ADAP DE COMP H-NPT 82","5/8\"-1/2\""]]},{"c":"aco","n":"Acople macho giratorio R2 NPT","i":"img/acop-macho-giratorio-r2-npt.webp","h":["Referencia","Medidas"],"r":[["15611SW-04-04","1/4\"-1/4\""],["15611SW-06-06","3/8\"-3/8\""],["15611SW-08-08","1/2\"-1/2\""],["15611SW-12-12","3/4\"-3/4\""],["15611SW-16-16","1\"-1\""]]},{"c":"aco","n":"Acople macho R2 NPT","i":"img/acop-macho-r2-npt.webp","h":["Referencia","Medidas"],"r":[["15611-04-04","1/4\"-1/4\""],["15611-06-06","3/8\"-3/8\""],["15611-08-08","1/2\"-1/2\""],["15611-12-12","3/4\"-3/4\""],["15611-16-16","1\"-1\""],["15611-20-20","1 1/4\"-1 1/4\""]]},{"c":"aco","n":"Hembra Karcher","i":"img/hembra-karcher.webp","h":["Referencia","Medidas"],"r":[["20011-0422","1/4\""]]},{"c":"aco","n":"Acople hembra SAE R1-R2 recta","i":"img/acop-hembra-sae-r1-r2-recta.webp","h":["Referencia","Medidas"],"r":[["27811-06-06","3/8\"-3/8\""]]},{"c":"aco","n":"Acople hembra JIC","i":"img/acop-hembra-jic.webp","h":["Referencia","Medidas"],"r":[["26711-04-04","7/16\"-1/4\""],["26711-06-06","9/16\"-3/8\""],["26711-08-08","3/4\"-1/2\""],["26711-08-10","3/4\"-5/8\""],["26711-10-10","7/8\"-5/8\""],["26711-12-12","1 1/16\"-3/4\""],["26711-16-16","1 5/16\"-1\""],["26711-20-20","1 5/8\"-1 1/4\""],["26711-24-24","1 7/8\"-1 1/2\""]]},{"c":"aco","n":"Férula R2","i":"img/ferula-r2.webp","h":["Referencia","Medidas"],"r":[["03310-04","1/4\""],["03310-05","5/16\""],["03310-06","3/8\""],["03310-08","1/2\""],["03310-10","5/8\""],["03310-12","3/4\""],["03310-16","1\""],["03310-20","1 1/4\""],["03310-24","1 1/2\""]]},{"c":"aco","n":"Férula latón","i":"img/ferula-laton.webp","h":["Referencia","Medidas"],"r":[["FL 3/16","3/16\""],["FL 1/4","1/4\""],["FL 5/16","5/16\""],["FL 3/8","3/8\""],["FL 7/16","7/16\""],["FL 1/2","1/2\""],["FL 5/8","5/8\""],["FL 3/4","3/4\""]]},{"c":"ada","n":"Adaptador JIC–NPT macho-macho","i":"img/adap-jic-npt-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1JT-04-02SP","7/16\"-1/8\""],["1JT-04-04SP","7/16\"-1/4\""],["1JT-04-06SP","7/16\"-3/8\""],["1JT-04-08SP","7/16\"-1/2\""],["1JT-05-04SP","1/2\"-1/4\""],["1JT-06-04SP","9/16\"-1/4\""],["1JT-06-06SP","9/16\"-3/8\""],["1JT-06-08SP","9/16\"-1/2\""],["1JT-08-04SP","3/4\"-1/4\""],["1JT-08-06SP","3/4\"-3/8\""],["1JT-08-08SP","3/4\"-1/2\""],["1JT-08-12SP","3/4\"-3/4\""],["1JT-10-06SP","7/8\"-3/8\""],["1JT-10-08SP","7/8\"-1/2\""],["1JT-12-08SP","1 1/16\"-1/2\""],["1JT-12-12SP","1 1/16\"-3/4\""],["1JT-12-16SP","1 1/16\"-1\""],["1JT-16-12SP","1 5/16\"-3/4\""],["1JT-16-16SP","1 5/16\"-1\""],["1JT-16-20SP","1 5/16\"-1 1/2\""],["1JT-20-20SP","1 5/8\"-1 1/4\""]]},{"c":"ada","n":"Adaptador codo 90° JIC – O-ring","i":"img/adap-codo-90-jic-oring.webp","h":["Referencia","Medidas"],"r":[["1JO9-04-04","7/16\"-7/16\""],["1JO9-04-06","7/16\"-9/16\""],["1JO9-06-06","9/16\"-9/16\""],["1JO9-06-08","9/16\"-3/4\""],["1JO9-08-06","3/4\"-9/16\""],["1JO9-08-08","3/4\"-3/4\""],["1JO9-10-08","7/8\"-3/4\""],["1JO9-08-10","3/4\"-7/8\""],["1JO9-10-10","7/8\"-7/8\""],["1JO9-12-12","1 1/16\"-1 1/16\""],["1JO9-16-16","1 5/16\"-1 5/16\""]]},{"c":"ada","n":"Adaptador JIC macho-macho","i":"img/adaptador-jic-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1J-04-04","7/16\"-7/16\""],["1J-05-05","1/2\"-1/2\""],["1J-06-06","9/16\"-9/16\""],["1J-08-08","3/4\"-3/4\""],["1J-10-10","7/8\"-7/8\""],["1J-12-12","1 1/16\"-1 1/16\""],["1J-16-16","1 5/16\"-1 5/16\""]]},{"c":"ada","n":"Adaptador unión macho NPT","i":"","h":["Referencia","Medidas"],"r":[["1N-02-02","1/8\"-1/8\""],["1N-04-04","1/4\"-1/4\""],["1N-06-06","3/8\"-3/8\""],["1N-08-08","1/2\"-1/2\""],["1N-12-12","3/4\"-3/4\""],["1N-16-16","1\"-1\""],["1N-20-20","1 1/4\"-1 1/4\""]]},{"c":"ada","n":"Adaptador codo 90° JIC-NPT macho-macho","i":"img/adap-codo-90-jic-npt-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1JT9-04-04SP","7/16\"-1/4\""],["1JT9-04-06SP","7/16\"-3/8\""],["1JT9-06-04SP","9/16\"-1/4\""],["1JT9-06-06SP","9/16\"-3/8\""],["1JT9-06-08SP","9/16\"-1/2\""],["1JT9-06-10SP","9/16\"-5/8\""],["1JT9-08-06SP","3/4\"-3/8\""],["1JT9-08-08SP","3/4\"-1/2\""],["1JT9-08-10SP","3/4\"-5/8\""],["1JT9-08-12SP","3/4\"-3/4\""],["1JT9-10-06SP","7/8\"-3/8\""],["1JT9-10-08SP","7/8\"-1/2\""],["1JT9-12-08SP","1 1/16\"-1/2\""],["1JT9-12-12SP","1 1/16\"-3/4\""],["1JT9-12-16SP","1 1/16\"-1\""],["1JT9-16-12SP","1 5/16\"-3/4\""],["1JT9-16-16SP","1 5/16\"-1\""]]},{"c":"man","n":"Manguera aire poliamida","i":"img/manguera-aire-poliamida.webp","h":["Descripción","Diámetro Externo"],"r":[["Manguera de Nylon Negra","3.20 mm (1/8\")"],["Manguera de Nylon Negra","3.98 mm (5/32\")"],["Manguera de Nylon Negra","4.83 mm (3/16\")"],["Manguera de Nylon Negra","6.35 mm (1/4\")"],["Manguera de Nylon Negra","8.00 mm (5/16\")"],["Manguera de Nylon Negra","9.52 mm (3/8\")"],["Manguera de Nylon Negra","12.7 mm (1/2\")"],["Manguera de Nylon Negra","15.9 mm (5/8\")"],["Manguera de Nylon Negra","19.05 mm (3/4\")"],["Manguera de Nylon Negra","4 mm"],["Manguera de Nylon Negra","6 mm"],["Manguera de Nylon Negra","8 mm"],["Manguera de Nylon Negra","10 mm"],["Manguera de Nylon Negra","12 mm"],["Manguera de Nylon Negra","16 mm"]]},{"c":"man","n":"Manguera aire poliuretano","i":"img/manguera-aire-poliuretano.webp","h":["Descripción","Diámetro Externo"],"r":[["Manguera Poliuretano Azul","4 mm"],["Manguera Poliuretano Azul","6 mm"],["Manguera Poliuretano Azul","8 mm"],["Manguera Poliuretano Azul","10 mm"],["Manguera Poliuretano Azul","12 mm"],["Manguera Poliuretano Azul","16 mm"],["Manguera Poliuretano Azul","6.35 mm (1/4\")"],["Manguera Poliuretano Azul","8 mm (5/16\")"],["Manguera Poliuretano Azul","9.52 mm (3/8\")"],["Manguera Poliuretano Azul","12.7 mm (1/2\")"]]},{"c":"man","n":"Manguera freno de aire SAE J1402 (DOT)","i":"img/manguera-j1402.webp","h":["Referencia","Medida"],"r":[["J1402-1/4\"","1/4\""],["J1402-3/8\"","3/8\""],["J1402-1/2\"","1/2\""]]},{"c":"man","n":"Manguera R14 teflón liso","i":"img/manguera-r14-teflon-liso.webp","h":["Referencia","Medidas"],"r":[["Manguera Teflón R14","1/4\""],["Manguera Teflón R14","5/16\""],["Manguera Teflón R14","3/8\""],["Manguera Teflón R14","1/2\""],["Manguera Teflón R14","5/8\""]]},{"c":"man","n":"Manguera surtidor de combustible","i":"img/manguera-surtidor-de-combustible.webp","h":["Referencia","Medida"],"r":[["Manguera Surtidor de Combustible","3/4\""]]},{"c":"man","n":"Manguera gemela oxiacetileno","i":"img/manguera-gemela-oxiacetileno.webp","h":["Referencia","Medida"],"r":[["Manguera Gemela Oxiacetileno","1/4\""]]},{"c":"gaz","n":"Gazas sin fin","i":"img/gazas-sin-fin.webp","h":["Referencia","Medida"],"r":[["AM-6-13","1/4\""],["AM-6-16","3/8\""],["AM-11-20","1/2\""],["AM-13-23","5/8\""],["AM-14-27","3/4\""],["AM-18-32","1\""],["AM-21-38","1-1/2\""],["AM-21-44","1-3/4\""],["AM-27-51","2\""],["AM-33-57","2-1/4\""],["AM-40-63","2-1/2\""],["AM-46-70","2-3/4\""],["AM-52-76","3\""],["AM-59-82","3-1/4\""],["AM-65-89","3-1/2\""],["AM-72-95","3-3/4\""],["AM-78-101","4\""],["AM-84-108","4-1/4\""],["AM-91-114","4-1/2\""],["AM-95-120","4-3/4\""],["AM-105-127","5\""],["AM-110-134","5-1/4\""],["AM-118-140","5-1/2\""],["AM-125-146","5-3/4\""],["AM-130-152","6\""],["AM-133-159","6-1/4\""],["AM-143-165","6-1/2\""],["AM-146-171","6-3/4\""],["AM-155-178","7\""]]},{"c":"gaz","n":"Gazas de torque (acero inoxidable)","i":"img/gazas-de-torque.webp","h":["Referencia","Diámetro de manguera","Ancho de banda"],"r":[["CT-17-32","1 1/4\"","5/8\""],["CT-23-38","1 1/2\"","5/8\""],["CT-29-44","1 3/4\"","5/8\""],["CT-44-67","2\"","5/8\""],["CT-57-79","2 1/2\"","5/8\""],["CT-70-92","2 3/4\"","5/8\""],["CT-83-105","3\"","5/8\""],["CT-95-117","4\"","5/8\""],["CT-108-130","4 1/2\"","5/8\""],["CT-121-143","5\"","5/8\""]]}];</script>
+const DATA=[{"c":"con","n":"Unión tee de compresión","i":"img/union-tee-de-compresion.webp","h":["Referencia","Medidas"],"r":[["UNION TEE DE COMPRESION 64","1/8\""],["UNION TEE DE COMPRESION 65","3/16\""],["UNION TEE DE COMPRESION 66","1/4\""],["UNION TEE DE COMPRESION 67","5/16\""],["UNION TEE DE COMPRESION 68","3/8\""],["UNION TEE DE COMPRESION 69","1/2\""],["UNION TEE DE COMPRESION 70","5/8\""]]},{"c":"con","n":"Unión tee de compresión macho 72","i":"img/union-tee-de-compresion-macho-72.webp","h":["Referencia","Medidas"],"r":[["UNION TEE DE COMPRES MACHO 72","1/4\"-1/8\""],["UNION TEE DE COMPRES MACHO 72","1/4\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","5/16\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","3/8\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","3/8\""],["UNION TEE DE COMPRES MACHO 72","1/2\""]]},{"c":"con","n":"Unión manguera KFRM","i":"img/union-manguera-kfrm.webp","h":["Referencia","Medidas"],"r":[["UNION MANGUERA KFRM","1/8\""],["3913-3","3/16\""],["3913-4","1/4\""],["3913-5","5/16\""],["3913-6","3/8\""],["3913-8","1/2\""]]},{"c":"con","n":"Tee hembra 311F","i":"img/tee-hembra-311f.webp","h":["Referencia","Medidas"],"r":[["TEE HEMBRA 311F","1/8\""],["TEE HEMBRA 311F","1/4\""],["TEE HEMBRA 311F","3/8\""],["TEE HEMBRA 311F","1/2\""]]},{"c":"con","n":"Tapón macho NPT hexagonal","i":"img/tapon-macho-npt-hexagonal.webp","h":["Referencia","Medidas"],"r":[["TAPON MACHO NPT HEXAGONAL","1/8\""],["TAPON MACHO NPT HEXAGONAL","1/4\""],["TAPON MACHO NPT HEXAGONAL","3/8\""],["TAPON MACHO NPT HEXAGONAL","1/2\""],["TAPON MACHO NPT HEXAGONAL","3/4\""]]},{"c":"con","n":"Tapón macho cabeza cuadrada","i":"img/tapon-macho-cabeza-cuadrada.webp","h":["Referencia","Medidas"],"r":[["TAPON MACHO CABEZA CUADRADA","1/8\""],["TAPON MACHO CABEZA CUADRADA","1/4\""],["TAPON MACHO CABEZA CUADRADA","3/8\""],["TAPON MACHO CABEZA CUADRADA","1/2\""],["TAPON MACHO CABEZA CUADRADA","3/4\""]]},{"c":"con","n":"Niple hexágono","i":"img/niple-hexagono.webp","h":["Referencia","Medidas"],"r":[["NIPLE HEXAGONO 306","1/8\"-1/8\""],["NIPLE HEXAGONO 307","1/4\"-1/8\""],["NIPLE HEXAGONO 308","1/4\"-1/4\""],["NIPLE HEXAGONO 309","3/8\"-1/8\""],["NIPLE HEXAGONO 310","3/8\"-1/4\""],["NIPLE HEXAGONO 311","3/8\"-3/8\""],["NIPLE HEXAGONO 312","1/2\"-1/4\""],["NIPLE HEXAGONO 313","1/2\"-3/8\""],["NIPLE HEXAGONO 314","1/2\"-1/2\""]]},{"c":"con","n":"Macho manguera KFPS","i":"img/macho-manguera-kfps.webp","h":["Referencia","Medidas"],"r":[["MACHO MANGUERA KFPS","1/4\"-1/8\""],["MACHO MANGUERA KFPS","1/4\"-1/4\""],["MACHO MANGUERA KFPS","1/4\"-3/8\""],["MACHO MANGUERA KFPS","1/4\"-1/2\""],["MACHO MANGUERA KFPS","5/16\"-1/8\""],["MACHO MANGUERA KFPS","5/16\"-1/4\""],["MACHO MANGUERA KFPS","5/16\"-3/8\""],["MACHO MANGUERA KFPS","3/8\"-1/8\""],["MACHO MANGUERA KFPS","3/8\"-1/4\""],["MACHO MANGUERA KFPS","3/8\"-3/8\""],["MACHO MANGUERA KFPS","3/8\"-1/2\""],["MACHO MANGUERA KFPS","1/2\"-1/4\""],["MACHO MANGUERA KFPS","1/2\"-3/8\""],["MACHO MANGUERA KFPS","1/2\"-1/2\""],["MACHO MANGUERA KFPS","1/2\"-3/4\""],["MACHO MANGUERA KFPS","5/8\"-3/8\""]]},{"c":"con","n":"Codo hembra 309F","i":"img/codo-hembra-309f.webp","h":["Referencia","Medidas"],"r":[["CODO HEMBRA 309F","1/8\""],["CODO HEMBRA 309F","1/4\""],["CODO HEMBRA 309F","3/8\""],["CODO HEMBRA 309F","1/2\""]]},{"c":"con","n":"Codo 90° unión compresión 69","i":"img/codo-90-union-compresion-69.webp","h":["Referencia","Medidas"],"r":[["CODO 90° UNION COMP 69","1/8\"-1/8\""],["CODO 90° UNION COMP 69","3/16\"-1/8\""],["CODO 90° UNION COMP 69","1/4\"-1/8\""],["CODO 90° UNION COMP 69","1/4\"-1/4\""],["CODO 90° UNION COMP 69","1/4\"-3/8\""],["CODO 90° UNION COMP 69","1/4\"-1/2\""],["CODO 90° UNION COMP 69","5/16\"-1/8\""],["CODO 90° UNION COMP 69","5/16\"-1/4\""],["CODO 90° UNION COMP 69","3/8\"-1/8\""],["CODO 90° UNION COMP 69","3/8\"-1/4\""],["CODO 90° UNION COMP 69","3/8\"-3/8\""],["CODO 90° UNION COMP 69","3/8\"-1/2\""],["CODO 90° UNION COMP 69","1/2\"-1/4\""],["CODO 90° UNION COMP 69","1/2\"-3/8\""],["CODO 90° UNION COMP 69","1/2\"-1/2\""]]},{"c":"con","n":"Codo 90° niple","i":"img/codo-90-niple.webp","h":["Referencia","Medidas"],"r":[["CODO 90° NIPLE","1/8\""],["CODO 90° NIPLE","1/4\""],["CODO 90° NIPLE","3/8\""],["CODO 90° NIPLE","1/2\""]]},{"c":"con","n":"Centro para manguera","i":"img/centro-para-manguera.webp","h":["Referencia","Medidas"],"r":[["CENTRO PARA MANGUERA","3/16\""],["CENTRO PARA MANGUERA","1/4\""],["CENTRO PARA MANGUERA","5/16\""],["CENTRO PARA MANGUERA","3/8\""],["CENTRO PARA MANGUERA","1/2\""],["CENTRO PARA MANGUERA","5/8\""],["CENTRO PARA MANGUERA","3/4\""]]},{"c":"con","n":"Adaptador T macho hembra","i":"img/adaptador-t-macho-hembra.webp","h":["Referencia","Medidas"],"r":[["ADAP. T MACHO HEMBRA 127","1/4"],["ADAP. T MACHO HEMBRA 128","3/8"],["ADAP. T MACHO HEMBRA 129","1/2"]]},{"c":"con","n":"Adaptador macho–hembra","i":"img/adaptador-machohembra.webp","h":["Referencia","Medidas"],"r":[["ADAPTADOR MACHO-HEMBRA 102","1/8\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 103","1/4\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 104","1/4\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 105","3/8\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 106","3/8\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 107","3/8\"-3/8\""],["ADAPTADOR MACHO-HEMBRA 108","3/8\"-1/2\""],["ADAPTADOR MACHO-HEMBRA 109","1/2\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 110","1/2\"-3/8\""],["ADAPTADOR MACHO-HEMBRA 111","1/2\"-1/2\""]]},{"c":"con","n":"Adaptador de compresión M–NPT","i":"img/adaptador-de-compresion-mnpt.webp","h":["Referencia","Medidas"],"r":[["ADAP. DE COMP M-NPT 68","1/8\"-1/8\""],["ADAP. DE COMP M-NPT 69","3/16\"-1/8\""],["ADAP. DE COMP M-NPT 70","1/4\"-1/8\""],["ADAP. DE COMP M-NPT 71","1/4\"-1/4\""],["ADAP. DE COMP M-NPT 72","1/4\"-3/8\""],["ADAP. DE COMP M-NPT 73","1/4\"-1/2\""],["ADAP. DE COMP M-NPT 74","5/16\"-1/8\""],["ADAP. DE COMP M-NPT 75","5/16\"-1/4\""],["ADAP. DE COMP M-NPT 76","3/8\"-1/8\""],["ADAP. DE COMP M-NPT 77","3/8\"-1/4\""],["ADAP. DE COMP M-NPT 78","3/8\"-3/8\""],["ADAP. DE COMP M-NPT 79","3/8\"-1/2\""],["ADAP. DE COMP M-NPT 80","1/2\"-1/4\""],["ADAP. DE COMP M-NPT 81","1/2\"-3/8\""],["ADAP. DE COMP M-NPT 82","1/2\"-1/2\""],["ADAP. DE COMP M-NPT 83","5/8\"-3/8\""],["ADAP. DE COMP M-NPT 84","5/8\"-1/2\""]]},{"c":"con","n":"Adaptador de compresión H–NPT","i":"img/adaptador-de-compresion-hnpt.webp","h":["Referencia","Medidas"],"r":[["ADAP DE COMP H-NPT 66","1/8\"-1/8\""],["ADAP DE COMP H-NPT 67","3/16\"-1/8\""],["ADAP DE COMP H-NPT 68","1/4\"-1/8\""],["ADAP DE COMP H-NPT 69","1/4\"-1/4\""],["ADAP DE COMP H-NPT 70","1/4\"-3/8\""],["ADAP DE COMP H-NPT 71","1/4\"-1/2\""],["ADAP DE COMP H-NPT 72","5/16\"-1/8\""],["ADAP DE COMP H-NPT 73","5/16\"-1/4\""],["ADAP DE COMP H-NPT 74","3/8\"-1/8\""],["ADAP DE COMP H-NPT 75","3/8\"-1/4\""],["ADAP DE COMP H-NPT 76","3/8\"-3/8\""],["ADAP DE COMP H-NPT 77","3/8\"-1/2\""],["ADAP DE COMP H-NPT 78","1/2\"-1/4\""],["ADAP DE COMP H-NPT 79","1/2\"-3/8\""],["ADAP DE COMP H-NPT 80","1/2\"-1/2\""],["ADAP DE COMP H-NPT 81","5/8\"-3/8\""],["ADAP DE COMP H-NPT 82","5/8\"-1/2\""]]},{"c":"aco","n":"Acople macho giratorio R2 NPT","i":"img/acop-macho-giratorio-r2-npt.webp","h":["Referencia","Medidas"],"r":[["15611SW-04-04","1/4\"-1/4\""],["15611SW-06-06","3/8\"-3/8\""],["15611SW-08-08","1/2\"-1/2\""],["15611SW-12-12","3/4\"-3/4\""],["15611SW-16-16","1\"-1\""]]},{"c":"aco","n":"Acople macho R2 NPT","i":"img/acop-macho-r2-npt.webp","h":["Referencia","Medidas"],"r":[["15611-04-04","1/4\"-1/4\""],["15611-06-06","3/8\"-3/8\""],["15611-08-08","1/2\"-1/2\""],["15611-12-12","3/4\"-3/4\""],["15611-16-16","1\"-1\""],["15611-20-20","1 1/4\"-1 1/4\""]]},{"c":"aco","n":"Hembra Karcher","i":"img/hembra-karcher.webp","h":["Referencia","Medidas"],"r":[["20011-0422","1/4\""]]},{"c":"aco","n":"Acople hembra SAE R1-R2 recta","i":"img/acop-hembra-sae-r1-r2-recta.webp","h":["Referencia","Medidas"],"r":[["27811-06-06","3/8\"-3/8\""]]},{"c":"aco","n":"Acople hembra JIC","i":"img/acop-hembra-jic.webp","h":["Referencia","Medidas"],"r":[["26711-04-04","7/16\"-1/4\""],["26711-06-06","9/16\"-3/8\""],["26711-08-08","3/4\"-1/2\""],["26711-08-10","3/4\"-5/8\""],["26711-10-10","7/8\"-5/8\""],["26711-12-12","1 1/16\"-3/4\""],["26711-16-16","1 5/16\"-1\""],["26711-20-20","1 5/8\"-1 1/4\""],["26711-24-24","1 7/8\"-1 1/2\""]]},{"c":"aco","n":"Férula R2","i":"img/ferula-r2.webp","h":["Referencia","Medidas"],"r":[["03310-04","1/4\""],["03310-05","5/16\""],["03310-06","3/8\""],["03310-08","1/2\""],["03310-10","5/8\""],["03310-12","3/4\""],["03310-16","1\""],["03310-20","1 1/4\""],["03310-24","1 1/2\""]]},{"c":"aco","n":"Férula latón","i":"img/ferula-laton.webp","h":["Referencia","Medidas"],"r":[["FL 3/16","3/16\""],["FL 1/4","1/4\""],["FL 5/16","5/16\""],["FL 3/8","3/8\""],["FL 7/16","7/16\""],["FL 1/2","1/2\""],["FL 5/8","5/8\""],["FL 3/4","3/4\""]]},{"c":"ada","n":"Adaptador JIC–NPT macho-macho","i":"img/adap-jic-npt-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1JT-04-02SP","7/16\"-1/8\""],["1JT-04-04SP","7/16\"-1/4\""],["1JT-04-06SP","7/16\"-3/8\""],["1JT-04-08SP","7/16\"-1/2\""],["1JT-05-04SP","1/2\"-1/4\""],["1JT-06-04SP","9/16\"-1/4\""],["1JT-06-06SP","9/16\"-3/8\""],["1JT-06-08SP","9/16\"-1/2\""],["1JT-08-04SP","3/4\"-1/4\""],["1JT-08-06SP","3/4\"-3/8\""],["1JT-08-08SP","3/4\"-1/2\""],["1JT-08-12SP","3/4\"-3/4\""],["1JT-10-06SP","7/8\"-3/8\""],["1JT-10-08SP","7/8\"-1/2\""],["1JT-12-08SP","1 1/16\"-1/2\""],["1JT-12-12SP","1 1/16\"-3/4\""],["1JT-12-16SP","1 1/16\"-1\""],["1JT-16-12SP","1 5/16\"-3/4\""],["1JT-16-16SP","1 5/16\"-1\""],["1JT-16-20SP","1 5/16\"-1 1/2\""],["1JT-20-20SP","1 5/8\"-1 1/4\""]]},{"c":"ada","n":"Adaptador codo 90° JIC – O-ring","i":"img/adap-codo-90-jic-oring.webp","h":["Referencia","Medidas"],"r":[["1JO9-04-04","7/16\"-7/16\""],["1JO9-04-06","7/16\"-9/16\""],["1JO9-06-06","9/16\"-9/16\""],["1JO9-06-08","9/16\"-3/4\""],["1JO9-08-06","3/4\"-9/16\""],["1JO9-08-08","3/4\"-3/4\""],["1JO9-10-08","7/8\"-3/4\""],["1JO9-08-10","3/4\"-7/8\""],["1JO9-10-10","7/8\"-7/8\""],["1JO9-12-12","1 1/16\"-1 1/16\""],["1JO9-16-16","1 5/16\"-1 5/16\""]]},{"c":"ada","n":"Adaptador JIC macho-macho","i":"img/adaptador-jic-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1J-04-04","7/16\"-7/16\""],["1J-05-05","1/2\"-1/2\""],["1J-06-06","9/16\"-9/16\""],["1J-08-08","3/4\"-3/4\""],["1J-10-10","7/8\"-7/8\""],["1J-12-12","1 1/16\"-1 1/16\""],["1J-16-16","1 5/16\"-1 5/16\""]]},{"c":"ada","n":"Adaptador unión macho NPT","i":"","h":["Referencia","Medidas"],"r":[["1N-02-02","1/8\"-1/8\""],["1N-04-04","1/4\"-1/4\""],["1N-06-06","3/8\"-3/8\""],["1N-08-08","1/2\"-1/2\""],["1N-12-12","3/4\"-3/4\""],["1N-16-16","1\"-1\""],["1N-20-20","1 1/4\"-1 1/4\""]]},{"c":"ada","n":"Adaptador codo 90° JIC-NPT macho-macho","i":"img/adap-codo-90-jic-npt-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1JT9-04-04SP","7/16\"-1/4\""],["1JT9-04-06SP","7/16\"-3/8\""],["1JT9-06-04SP","9/16\"-1/4\""],["1JT9-06-06SP","9/16\"-3/8\""],["1JT9-06-08SP","9/16\"-1/2\""],["1JT9-06-10SP","9/16\"-5/8\""],["1JT9-08-06SP","3/4\"-3/8\""],["1JT9-08-08SP","3/4\"-1/2\""],["1JT9-08-10SP","3/4\"-5/8\""],["1JT9-08-12SP","3/4\"-3/4\""],["1JT9-10-06SP","7/8\"-3/8\""],["1JT9-10-08SP","7/8\"-1/2\""],["1JT9-12-08SP","1 1/16\"-1/2\""],["1JT9-12-12SP","1 1/16\"-3/4\""],["1JT9-12-16SP","1 1/16\"-1\""],["1JT9-16-12SP","1 5/16\"-3/4\""],["1JT9-16-16SP","1 5/16\"-1\""]]},{"c":"man","n":"Manguera aire poliamida","i":"img/manguera-aire-poliamida.webp","h":["Descripción","Diámetro Externo"],"r":[["Manguera de Nylon Negra","3.20 mm (1/8\")"],["Manguera de Nylon Negra","3.98 mm (5/32\")"],["Manguera de Nylon Negra","4.83 mm (3/16\")"],["Manguera de Nylon Negra","6.35 mm (1/4\")"],["Manguera de Nylon Negra","8.00 mm (5/16\")"],["Manguera de Nylon Negra","9.52 mm (3/8\")"],["Manguera de Nylon Negra","12.7 mm (1/2\")"],["Manguera de Nylon Negra","15.9 mm (5/8\")"],["Manguera de Nylon Negra","19.05 mm (3/4\")"],["Manguera de Nylon Negra","4 mm"],["Manguera de Nylon Negra","6 mm"],["Manguera de Nylon Negra","8 mm"],["Manguera de Nylon Negra","10 mm"],["Manguera de Nylon Negra","12 mm"],["Manguera de Nylon Negra","16 mm"]]},{"c":"man","n":"Manguera aire poliuretano","i":"img/manguera-aire-poliuretano.webp","h":["Descripción","Diámetro Externo"],"r":[["Manguera Poliuretano Azul","4 mm"],["Manguera Poliuretano Azul","6 mm"],["Manguera Poliuretano Azul","8 mm"],["Manguera Poliuretano Azul","10 mm"],["Manguera Poliuretano Azul","12 mm"],["Manguera Poliuretano Azul","16 mm"],["Manguera Poliuretano Azul","6.35 mm (1/4\")"],["Manguera Poliuretano Azul","8 mm (5/16\")"],["Manguera Poliuretano Azul","9.52 mm (3/8\")"],["Manguera Poliuretano Azul","12.7 mm (1/2\")"]]},{"c":"man","n":"Manguera freno de aire SAE J1402 (DOT)","i":"img/manguera-j1402.webp","h":["Referencia","Medida"],"r":[["J1402-1/4\"","1/4\""],["J1402-3/8\"","3/8\""],["J1402-1/2\"","1/2\""]]},{"c":"man","n":"Manguera R14 teflón liso","i":"img/manguera-r14-teflon-liso.webp","h":["Referencia","Medidas"],"r":[["Manguera Teflón R14","1/4\""],["Manguera Teflón R14","5/16\""],["Manguera Teflón R14","3/8\""],["Manguera Teflón R14","1/2\""],["Manguera Teflón R14","5/8\""]]},{"c":"man","n":"Manguera surtidor de combustible","i":"img/manguera-surtidor-de-combustible.webp","h":["Referencia","Medida"],"r":[["Manguera Surtidor de Combustible","3/4\""]]},{"c":"man","n":"Manguera gemela oxiacetileno","i":"img/manguera-gemela-oxiacetileno.webp","h":["Referencia","Medida"],"r":[["Manguera Gemela Oxiacetileno","1/4\""]]},{"c":"gaz","n":"Gazas sin fin","i":"img/gazas-sin-fin.webp","h":["Referencia","Medida"],"r":[["AM-6-13","1/4\""],["AM-6-16","3/8\""],["AM-11-20","1/2\""],["AM-13-23","5/8\""],["AM-14-27","3/4\""],["AM-18-32","1\""],["AM-21-38","1-1/2\""],["AM-21-44","1-3/4\""],["AM-27-51","2\""],["AM-33-57","2-1/4\""],["AM-40-63","2-1/2\""],["AM-46-70","2-3/4\""],["AM-52-76","3\""],["AM-59-82","3-1/4\""],["AM-65-89","3-1/2\""],["AM-72-95","3-3/4\""],["AM-78-101","4\""],["AM-84-108","4-1/4\""],["AM-91-114","4-1/2\""],["AM-95-120","4-3/4\""],["AM-105-127","5\""],["AM-110-134","5-1/4\""],["AM-118-140","5-1/2\""],["AM-125-146","5-3/4\""],["AM-130-152","6\""],["AM-133-159","6-1/4\""],["AM-143-165","6-1/2\""],["AM-146-171","6-3/4\""],["AM-155-178","7\""]]},{"c":"gaz","n":"Gazas de torque (acero inoxidable)","i":"img/gazas-de-torque.webp","h":["Referencia","Diámetro de manguera","Ancho de banda"],"r":[["CT-17-32","1 1/4\"","5/8\""],["CT-23-38","1 1/2\"","5/8\""],["CT-29-44","1 3/4\"","5/8\""],["CT-44-67","2\"","5/8\""],["CT-57-79","2 1/2\"","5/8\""],["CT-70-92","2 3/4\"","5/8\""],["CT-83-105","3\"","5/8\""],["CT-95-117","4\"","5/8\""],["CT-108-130","4 1/2\"","5/8\""],["CT-121-143","5\"","5/8\""]]}];const BATS=[
+// n, modelo, codigo, Ah, CCA, BCI, polaridad, terminal, dimensiones, kg, reserva, tipo, foto, ficha
+[1,'NS40Z','59-20-B20R',36,360,'NS40','+/-','Tipo B','187 × 127 × 221',10.1,36,'auto','NS40Z','NS40Z-Turman'],
+[2,'NS40ZL','59-20-B20L',36,360,'NS40','-/+','Tipo B','187 × 127 × 221',10.1,36,'auto','NS40ZL','NS40ZL-Turman'],
+[3,'42/72ZL','59-20-4272',45,400,'42/72','+/-','Tipo A','256 × 174 × 174',13.8,45,'auto','42-72ZL','42-72ZL-Turman'],
+[4,'99','59-20-CI99',45,450,'99','-/+','Tipo A','210 × 176 × 174',10.8,45,'auto','99','99-Turman'],
+[5,'51/NS60Z','59-20-C24R',45,480,'51','+/-','Tipo A','236 × 127 × 220',12.7,45,'auto','NS60Z','51-NS60Z-Turman'],
+[6,'51R/NS60ZL','59-20-C24L',45,480,'51R','-/+','Tipo A','236 × 127 × 220',12.7,45,'auto','NS60ZL','51R-NS60ZL-Turman'],
+[7,'24/N50Z','59-20-D26R',50,550,'24','+/-','Tipo A','277 × 172 × 224',18.4,50,'auto','N50Z','24-N50Z-Turman'],
+[8,'24/N50ZL','59-20-D26L',50,550,'24','-/+','Tipo A','277 × 172 × 224',18.4,50,'auto','N50ZL-550','24-N50ZL-Turman'],
+[9,'42/70ZL','59-20-4270',55,500,'42/70','-/+','Tipo A','256 × 174 × 174',13.8,55,'auto','42-70ZL','42-70ZL-Turman'],
+[10,'35/55D23L','59-20-5500',60,600,'35','-/+','Tipo A','246 × 174 × 224',16.5,60,'auto','55D23L','35-55D23L-Turman'],
+[11,'47/55530ZL','59-20-6221',62,600,'47','-/+','Tipo A','241 × 174 × 189',14.9,62,'auto','55530ZL','47-55530ZL-Turman'],
+[12,'24/N50ZL 600','59-20-5D26L',65,600,'24','-/+','Tipo A','277 × 172 × 224',18.4,65,'auto','N50ZL','24-N50ZL-600-Turman'],
+[13,'41/56618','59-20-8750',75,750,'41','-/+','Tipo A','297 × 175 × 174',16.3,75,'auto','56618','41-56618-Turman'],
+[14,'27/NX120Z','59-20-D31R',80,700,'27','+/-','Tipo A','324 × 174 × 223',21.3,80,'suv','NX120Z','27-NX120Z-Turman'],
+[15,'27/NX120ZL','59-20-D31L',80,700,'27','-/+','Tipo A','324 × 174 × 223',21.3,80,'suv','NX120ZL','27-NX120ZL-Turman'],
+[16,'31TP','59-20-1900',100,930,'31','','Tipo Twin','329 × 172 × 244',27.2,100,'pes','31TP','31TP-Turman'],
+[17,'4D/N150','59-20-5G51',220,1150,'4D','','Tipo A','531 × 210 × 245',44.2,220,'pes','N150','4D-N150-Turman'],
+[18,'8D/N200','59-20-5H52',220,1400,'8D','','Tipo A','527 × 279 × 250',58.6,220,'pes','N200','8D-N200-Turman'],
+[19,'AGM 47 L2/H5','59-20-60H5',60,860,'L2','-/+','Tipo A','242 × 175 × 190',17.5,60,'agm','AGM47-H5','AGM-47-L2-H5-Turman'],
+[20,'AGM 48 L3/H6','59-20-70H6',70,1012,'L3','-/+','Tipo A','278 × 175 × 190',20.4,70,'agm','AGM48-H6','AGM-48-L3-H6-Turman'],
+[21,'AGM 94R L4/H7','59-20-80H7',80,1055,'L4','-/+','Tipo A','315 × 175 × 190',22.8,80,'agm','AGM94R-H7','AGM-94R-L4-H7-Turman'],
+[22,'AGM 49 L5/H8','59-20-92H8',92,1130,'L5','-/+','Tipo A','353 × 175 × 190',26.5,92,'agm','AGM49-H8','AGM-49-L5-H8-Turman']
+];
+const BTYPES={auto:['Automotriz','Arranque firme y energía confiable para vehículos compatibles, con desempeño pensado para el uso diario.'],suv:['SUV, pickup y 4x4','Potencia confiable para SUVs, pickups y vehículos 4x4 compatibles, incluso en recorridos exigentes.'],pes:['Trabajo pesado','Energía de alto nivel para camiones, buses y maquinaria compatible que exige respuesta constante.'],agm:['AGM','Tecnología AGM para vehículos compatibles con altas demandas eléctricas y una respuesta de arranque superior.']};
+</script>
 <script>
 {
 const WA='https://wa.me/50670729739';
@@ -248,6 +425,33 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const nm=c=>LINES.find(l=>l[0]===c)[1];
 DATA.sort((a,b)=>LINES.findIndex(l=>l[0]===a.c)-LINES.findIndex(l=>l[0]===b.c));DATA.forEach((g,i)=>{g.id=i;g.t=norm([g.n,nm(g.c),...g.r.flat()].join(' '));g.s=[...new Set(g.r.map(r=>g.h[0]==='Referencia'&&g.h[1]?r[1]:r[1]||r[0]))]});
 const $=id=>document.getElementById(id);
+const BT=Object.entries(BTYPES);
+const DESC={1:'Energía confiable para automóviles compactos y vehículos livianos compatibles en el uso diario.',2:'Energía confiable para automóviles compactos y vehículos livianos compatibles en el uso diario.',16:BTYPES.suv[1]};
+const B=BATS.map(a=>({n:a[0],m:a[1],c:a[2],ah:a[3],cca:a[4],bci:a[5],pol:a[6],t:a[7],dim:a[8],kg:a[9],rc:a[10],k:a[11],f:'baterias/fotos/'+a[12]+'.webp',fi:'baterias/fichas/'+a[13]}));
+B.forEach(b=>b.s=norm([b.m,b.c,'BCI '+b.bci,BTYPES[b.k][0],b.ah+'ah',b.cca+'cca'].join(' ')));
+let bc='all';
+const $b=id=>document.getElementById(id);
+$b('bchips').innerHTML=[['all','Todas'],...BT.map(([k,v])=>[k,v[0]])].map(([c,n])=>`<button type="button" data-c="${c}" aria-pressed="${c==='all'}">${n}</button>`).join('');
+const kg=x=>String(x).replace('.',',');
+const bcard=b=>`<article class="bat"><div class="th"><span class="no">${String(b.n).padStart(2,'0')}</span><span class="tp">${BTYPES[b.k][0]}</span><img src="${b.f}" alt="Batería TURMAN ${b.m}" loading="lazy"></div><h3>${b.m}</h3><span class="cd">Código ${b.c}</span><div class="big"><div>12 V<small>voltaje</small></div><div>${b.ah} Ah<small>capacidad</small></div><div>${b.cca}<small>CCA</small></div></div><dl class="sp"><dt>BCI</dt><dd>${b.bci}</dd>${b.pol?`<dt>Polaridad</dt><dd>${b.pol}</dd>`:`<dt>Aplicación</dt><dd>Pesado</dd>`}<dt>Terminal</dt><dd>${b.t}</dd><dt>Dimensiones</dt><dd>${b.dim} mm</dd><dt>Peso</dt><dd>${kg(b.kg)} kg</dd><dt>Reserva</dt><dd>${b.rc} min</dd></dl><p>${DESC[b.n]||BTYPES[b.k][1]}</p><div class="ba"><button type="button" class="btn bt" data-f="${b.n}">Ficha técnica</button><a class="btn bo" href="${WA}?text=${encodeURIComponent('Hola Turman, quiero cotizar la batería '+b.m+' (código '+b.c+').')}">Cotizar</a></div></article>`;
+const bdraw=()=>{
+  const ws=norm($b('bq').value.trim()).split(/\s+/).filter(Boolean);const o=$b('bo').value;
+  const l=B.filter(b=>(bc==='all'||b.k===bc)&&ws.every(w=>b.s.includes(w))).sort((x,y)=>o==='n'?x.n-y.n:y[o]-x[o]||x.n-y.n);
+  $b('bgrid').innerHTML=l.map(bcard).join('')||'<div class="warn"><p>No hay baterías con esa búsqueda. Escríbanos por WhatsApp con la marca, modelo y año de su vehículo.</p></div>';
+  $b('bcount').textContent=`${l.length} de ${B.length} baterías`;
+};
+$b('bchips').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;bc=t.dataset.c;$b('bchips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===t));bdraw()});
+$b('bq').addEventListener('input',bdraw);$b('bo').addEventListener('change',bdraw);
+bdraw();
+const dlg=$b('dlg');
+$b('bgrid').addEventListener('click',e=>{const t=e.target.closest('[data-f]');if(!t)return;const b=B.find(x=>x.n==t.dataset.f);$b('dt').textContent='Ficha técnica '+b.m;$b('di').src=b.fi+'.webp';$b('di').alt='Ficha técnica de la batería TURMAN '+b.m;$b('dp').href=b.fi+'.pdf';if(dlg.showModal)dlg.showModal();else location.href=b.fi+'.pdf'});
+$b('dc').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const RV=[['Carretera',1],['Construcción y maquinaria',2],['Transporte pesado',3],['SUV y ciudad',4],['Campo y agro',5]];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$b('reel').innerHTML=RV.map(([t,i])=>`<figure><video src="baterias/media/video-${i}.mp4" poster="baterias/media/video-${i}.jpg" muted loop playsinline preload="none" ${still?'controls':'autoplay'} aria-label="Video: ${t}"></video><figcaption>${t}</figcaption></figure>`).join('');
+if(!still&&'IntersectionObserver' in window){const vo=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.3});document.querySelectorAll('#reel video').forEach(v=>vo.observe(v))}
+
 $('lines').innerHTML=LINES.map(([c,n,d])=>{const f=DATA.find(g=>g.c===c&&g.i);const k=DATA.filter(g=>g.c===c).length;return `<button type="button" data-c="${c}"><span class="th"><img src="${f.i}" alt="" loading="lazy"></span><b>${n}</b><span>${d}. ${k} productos</span></button>`}).join('');
 let cur='all';
 $('chips').innerHTML=[['all','Todo'],...LINES.map(l=>[l[0],l[1]])].map(([c,n])=>`<button type="button" data-c="${c}" aria-pressed="${c==='all'}">${n}</button>`).join('');
@@ -269,7 +473,7 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 $('lines').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick(b.dataset.c);$('catalogo').scrollIntoView()}});
 $('q').addEventListener('input',draw);
 draw();
-$('prod').insertAdjacentHTML('beforeend',LINES.map(([c,n])=>`<optgroup label="${n}">${DATA.filter(g=>g.c===c).map(g=>`<option>${esc(g.n)}</option>`).join('')}</optgroup>`).join('')+'<option>Otro</option>');
+$('prod').insertAdjacentHTML('beforeend',`<optgroup label="Baterías TURMAN">${B.map(b=>`<option>Batería ${b.m}</option>`).join('')}</optgroup>`+LINES.map(([c,n])=>`<optgroup label="${n}">${DATA.filter(g=>g.c===c).map(g=>`<option>${esc(g.n)}</option>`).join('')}</optgroup>`).join('')+'<option>Otro</option>');
 $('f').addEventListener('submit',e=>{
   e.preventDefault();
   const v=id=>$(id).value.trim();
