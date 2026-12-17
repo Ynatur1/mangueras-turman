@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mangueras Turman</title>
+<meta name="claude:search" content="Sitio web de Mangueras Turman, tienda de mangueras hidráulicas e industriales. Muestra su catálogo de mangueras, acoples y adaptadores hidráulicos, conexiones de bronce y gazas con referencias y medidas, con buscador y filtros, y un formulario que arma una consulta por WhatsApp. Diseño grafito y naranja con fotos de producto, al estilo de un catálogo de ferretería industrial.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141518);--ink:light-dark(#16171a,#f2f2f3);--mut:light-dark(#555a62,#a9aeb6);
+--or:#fe6100;--or2:light-dark(#c74a00,#ff8a40);--dk:#17181b;--dk2:#222429;--pale:light-dark(#f4f3f1,#1d1f23);
+--line:light-dark(#e4e2de,#2c2f35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:900;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.4vw,56px)}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:18px;font-weight:800;line-height:1.25;margin:0}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:800;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.bo{background:var(--or);color:#fff}.bo:hover{background:#e55700}
+.bl{border-color:#ffffff66;color:#fff}.bl:hover{border-color:#fff}
+.bd{background:var(--dk);color:#fff}
+.wa svg{width:20px;height:20px;fill:currentColor}
+
+nav{position:sticky;top:0;z-index:9;background:var(--dk);color:#fff;padding-inline:max(5vw,16px);border-bottom:3px solid var(--or)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:42px;width:auto}
+.brand b{font-size:22px;font-weight:900;letter-spacing:.04em}
+.brand small{display:block;font-size:13px;color:#b9bcc2;font-weight:600;letter-spacing:0}
+nav ul{display:flex;gap:4px 24px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:600;display:inline-block;padding:10px 0;color:#e6e7e9}
+nav ul a:hover{color:var(--or)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:900px){nav ul{display:none}}
+@media(max-width:420px){.brand small{display:none}nav .btn span{display:none}}
+
+.hero{background:var(--dk);color:#fff;padding-top:clamp(32px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{font-size:18px;color:#d3d5d9}
+
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 28px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.facts li{border-top:2px solid var(--or);padding-top:10px;font-weight:700;font-size:15px}
+.facts small{display:block;color:#9da1a8;font-weight:600;font-size:13px}
+.pic{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px #0008;aspect-ratio:694/370}
+.pic img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
+
+.lines{background:var(--dk);padding-top:0;color:#fff}
+.lg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.lg button{all:unset;cursor:pointer;background:var(--dk2);border-radius:14px;padding:14px;display:grid;gap:8px;align-content:start;border:2px solid transparent}
+.lg button:hover,.lg button:focus-visible{border-color:var(--or)}
+.lg .th{background:#fff;border-radius:10px;height:96px;display:grid;place-items:center;padding:8px}
+.lg .th img{max-height:80px;width:auto;object-fit:contain}
+.lg b{font-size:17px;font-weight:800;line-height:1.2}
+.lg span{font-size:14px;color:#a9aeb6}
+@media(max-width:980px){.lg{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}}
+
+.head{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;align-items:end;margin-bottom:24px}
+.head p{color:var(--mut);margin:0}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.tools input{flex:1 1 260px;font:16px Archivo,system-ui,sans-serif;min-height:48px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:var(--pale);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{font:700 15px Archivo,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+#count{color:var(--mut);font-size:15px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+.card{background:var(--pale);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.card .th{background:#fff;border-radius:10px;height:130px;display:grid;place-items:center;padding:10px}
+.card .th img{max-height:110px;width:auto;object-fit:contain}
+.card .th.no{background:var(--dk2)}
+.card .th.no b{color:var(--or);font-size:28px;font-weight:900}
+.card .k{font-size:13px;font-weight:700;color:var(--or2)}
+.sz{display:flex;flex-wrap:wrap;gap:6px}
+.sz span{font-size:13.5px;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+details{font-size:14.5px}
+summary{cursor:pointer;font-weight:700;min-height:32px;display:flex;align-items:center;color:var(--mut)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:6px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:13px;color:var(--mut)}
+.card .q{margin-top:auto;font-weight:800;color:var(--or2);text-decoration:none;font-size:15px;padding-top:4px}
+.card .q:hover{text-decoration:underline}
+#none{display:none;padding:30px;text-align:center;background:var(--pale);border-radius:16px}
+
+.brands{background:var(--dk);color:#fff}
+.brands .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.brands p{color:#c8cbd0}
+.bl2{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:0}
+.bl2 li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;border-top:1px solid #ffffff22;padding:12px 0}
+.bl2 b{color:var(--or)}
+@media(max-width:860px){.brands .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.ct{background:var(--or);color:#fff}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px)}
+.ct p{color:#fff3ea}
+.info{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:0}
+.info li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;border-top:1px solid #ffffff55;padding:12px 0;font-weight:600}
+.info b{font-weight:800}
+form{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:16px Archivo,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:2px solid var(--line);background:var(--pale);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+#out{display:none;gap:10px}
+#out.show{display:grid}
+#out p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:860px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}.info li,.bl2 li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+footer{background:var(--dk);color:#b9bcc2;padding-block:28px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;align-items:center}
+footer img{height:36px;width:auto}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.5-.4z"/></symbol></svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Mangueras Turman, inicio">
+      <img src="img/logo-blanco.png" alt="" width="34" height="42">
+      <span><b>TURMAN</b><small>Mangueras hidráulicas e industriales</small></span>
+    </a>
+    <ul>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#marcas">Marcas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn bo wa" href="https://wa.me/50670729739"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Mangueras hidráulicas e industriales en La Trinidad, Alajuela</h1>
+      <p>Mangueras, acoples y adaptadores hidráulicos, conexiones de bronce y gazas para maquinaria, transporte, taller e industria. Consulte medidas y referencias en nuestro catálogo y cotice por WhatsApp.</p>
+      <div class="acts">
+        <a class="btn bo wa" href="https://wa.me/50670729739"><svg><use href="#wa"/></svg>Cotizar por WhatsApp</a>
+        <a class="btn bl" href="#catalogo">Ver catálogo</a>
+      </div>
+      <ul class="facts">
+        <li><small>WhatsApp</small>+506 7072-9739</li>
+        <li><small>Instagram</small>@manguerasturman</li>
+        <li><small>Ubicación</small>La Trinidad, Alajuela</li>
+      </ul>
+    </div>
+    <div class="pic"><img src="img/hero-mangueras.webp" alt="Mangueras hidráulicas Jason con conexiones prensadas" width="694" height="370"></div>
+  </div>
+</header>
+
+<section class="band lines" aria-label="Líneas de producto">
+  <div class="wrap"><div class="lg" id="lines"></div></div>
+</section>
+
+<section class="band" id="catalogo">
+  <div class="wrap">
+    <div class="head">
+      <h2>Catálogo de productos</h2>
+      <p>Referencias y medidas de nuestros catálogos. Consulte disponibilidad y precio por WhatsApp.</p>
+    </div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Buscar por producto, referencia o medida (ej. JIC, 1/2, 26711)" aria-label="Buscar en el catálogo" autocomplete="off">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por línea"></div>
+    </div>
+    <p id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div id="none">No encontramos productos con esa búsqueda. Escríbanos por WhatsApp y le ayudamos a encontrar la pieza.</div>
+  </div>
+</section>
+
+<section class="band brands" id="marcas">
+  <div class="wrap">
+    <div>
+      <h2>Marcas que trabajamos</h2>
+      <p>Además de mangueras y conexiones, en Turman encuentra lubricantes, baterías y repuestos.</p>
+      <ul class="bl2">
+        <li><b>Mangueras</b><span>Jason Industrial</span></li>
+        <li><b>Lubricantes</b><span>Repsol, Mannol</span></li>
+        <li><b>Repuestos</b><span>Goodyear, Falko Parts</span></li>
+        <li><b>Baterías</b><span>Full Power</span></li>
+      </ul>
+    </div>
+    <div class="pic" style="aspect-ratio:1024/560"><img src="img/lubricantes.webp" alt="Batería Full Power, fajas Goodyear y aceites hidráulicos Mannol y Repsol" width="1024" height="560" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="band ct" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Cotice su pedido</h2>
+      <p>Indíquenos el producto, la medida y la cantidad. Le respondemos por WhatsApp con precio y disponibilidad.</p>
+      <ul class="info">
+        <li><b>WhatsApp</b><span><a href="https://wa.me/50670729739">+506 7072-9739</a></span></li>
+        <li><b>Instagram</b><span><a href="https://www.instagram.com/manguerasturman/">@manguerasturman</a></span></li>
+        <li><b>Ubicación</b><span>La Trinidad, provincia de Alajuela, Costa Rica</span></li>
+      </ul>
+    </div>
+    <form id="f">
+      <label>Nombre<input id="n" name="nombre" autocomplete="name" required></label>
+      <label>Empresa (opcional)<input id="emp" name="empresa" autocomplete="organization"></label>
+      <label class="full">Producto
+        <select id="prod" name="producto"><option value="">Seleccione un producto</option></select>
+      </label>
+      <label>Medida<input id="med" name="medida" placeholder="Ej.: 1/2&quot;"></label>
+      <label>Cantidad<input id="cant" name="cantidad" inputmode="numeric" placeholder="Ej.: 10"></label>
+      <label class="full">Detalle<textarea id="msg" name="detalle" placeholder="Largo de manguera, tipo de rosca, uso, etc."></textarea></label>
+      <button class="btn bo full" type="submit">Preparar mensaje de WhatsApp</button>
+      <div id="out" class="full" role="status">
+        <p>Su mensaje está listo. Ábralo en WhatsApp para enviarlo:</p>
+        <a id="wal" class="btn bd wa" href="https://wa.me/50670729739"><svg><use href="#wa"/></svg>Abrir WhatsApp</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo-blanco.png" alt="" width="29" height="36"><b style="color:#fff">TURMAN</b></a>
+    <span>Mangueras hidráulicas e industriales · La Trinidad, Alajuela, Costa Rica</span>
+    <a href="https://www.instagram.com/manguerasturman/">@manguerasturman</a>
+  </div>
+</footer>
+<script>
+const DATA=[{"c":"con","n":"Unión tee de compresión","i":"img/union-tee-de-compresion.webp","h":["Referencia","Medidas"],"r":[["UNION TEE DE COMPRESION 64","1/8\""],["UNION TEE DE COMPRESION 65","3/16\""],["UNION TEE DE COMPRESION 66","1/4\""],["UNION TEE DE COMPRESION 67","5/16\""],["UNION TEE DE COMPRESION 68","3/8\""],["UNION TEE DE COMPRESION 69","1/2\""],["UNION TEE DE COMPRESION 70","5/8\""]]},{"c":"con","n":"Unión tee de compresión macho 72","i":"img/union-tee-de-compresion-macho-72.webp","h":["Referencia","Medidas"],"r":[["UNION TEE DE COMPRES MACHO 72","1/4\"-1/8\""],["UNION TEE DE COMPRES MACHO 72","1/4\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","5/16\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","3/8\"-1/4\""],["UNION TEE DE COMPRES MACHO 72","3/8\""],["UNION TEE DE COMPRES MACHO 72","1/2\""]]},{"c":"con","n":"Unión manguera KFRM","i":"img/union-manguera-kfrm.webp","h":["Referencia","Medidas"],"r":[["UNION MANGUERA KFRM","1/8\""],["3913-3","3/16\""],["3913-4","1/4\""],["3913-5","5/16\""],["3913-6","3/8\""],["3913-8","1/2\""]]},{"c":"con","n":"Tee hembra 311F","i":"img/tee-hembra-311f.webp","h":["Referencia","Medidas"],"r":[["TEE HEMBRA 311F","1/8\""],["TEE HEMBRA 311F","1/4\""],["TEE HEMBRA 311F","3/8\""],["TEE HEMBRA 311F","1/2\""]]},{"c":"con","n":"Tapón macho NPT hexagonal","i":"img/tapon-macho-npt-hexagonal.webp","h":["Referencia","Medidas"],"r":[["TAPON MACHO NPT HEXAGONAL","1/8\""],["TAPON MACHO NPT HEXAGONAL","1/4\""],["TAPON MACHO NPT HEXAGONAL","3/8\""],["TAPON MACHO NPT HEXAGONAL","1/2\""],["TAPON MACHO NPT HEXAGONAL","3/4\""]]},{"c":"con","n":"Tapón macho cabeza cuadrada","i":"img/tapon-macho-cabeza-cuadrada.webp","h":["Referencia","Medidas"],"r":[["TAPON MACHO CABEZA CUADRADA","1/8\""],["TAPON MACHO CABEZA CUADRADA","1/4\""],["TAPON MACHO CABEZA CUADRADA","3/8\""],["TAPON MACHO CABEZA CUADRADA","1/2\""],["TAPON MACHO CABEZA CUADRADA","3/4\""]]},{"c":"con","n":"Niple hexágono","i":"img/niple-hexagono.webp","h":["Referencia","Medidas"],"r":[["NIPLE HEXAGONO 306","1/8\"-1/8\""],["NIPLE HEXAGONO 307","1/4\"-1/8\""],["NIPLE HEXAGONO 308","1/4\"-1/4\""],["NIPLE HEXAGONO 309","3/8\"-1/8\""],["NIPLE HEXAGONO 310","3/8\"-1/4\""],["NIPLE HEXAGONO 311","3/8\"-3/8\""],["NIPLE HEXAGONO 312","1/2\"-1/4\""],["NIPLE HEXAGONO 313","1/2\"-3/8\""],["NIPLE HEXAGONO 314","1/2\"-1/2\""]]},{"c":"con","n":"Macho manguera KFPS","i":"img/macho-manguera-kfps.webp","h":["Referencia","Medidas"],"r":[["MACHO MANGUERA KFPS","1/4\"-1/8\""],["MACHO MANGUERA KFPS","1/4\"-1/4\""],["MACHO MANGUERA KFPS","1/4\"-3/8\""],["MACHO MANGUERA KFPS","1/4\"-1/2\""],["MACHO MANGUERA KFPS","5/16\"-1/8\""],["MACHO MANGUERA KFPS","5/16\"-1/4\""],["MACHO MANGUERA KFPS","5/16\"-3/8\""],["MACHO MANGUERA KFPS","3/8\"-1/8\""],["MACHO MANGUERA KFPS","3/8\"-1/4\""],["MACHO MANGUERA KFPS","3/8\"-3/8\""],["MACHO MANGUERA KFPS","3/8\"-1/2\""],["MACHO MANGUERA KFPS","1/2\"-1/4\""],["MACHO MANGUERA KFPS","1/2\"-3/8\""],["MACHO MANGUERA KFPS","1/2\"-1/2\""],["MACHO MANGUERA KFPS","1/2\"-3/4\""],["MACHO MANGUERA KFPS","5/8\"-3/8\""]]},{"c":"con","n":"Codo hembra 309F","i":"img/codo-hembra-309f.webp","h":["Referencia","Medidas"],"r":[["CODO HEMBRA 309F","1/8\""],["CODO HEMBRA 309F","1/4\""],["CODO HEMBRA 309F","3/8\""],["CODO HEMBRA 309F","1/2\""]]},{"c":"con","n":"Codo 90° unión compresión 69","i":"img/codo-90-union-compresion-69.webp","h":["Referencia","Medidas"],"r":[["CODO 90° UNION COMP 69","1/8\"-1/8\""],["CODO 90° UNION COMP 69","3/16\"-1/8\""],["CODO 90° UNION COMP 69","1/4\"-1/8\""],["CODO 90° UNION COMP 69","1/4\"-1/4\""],["CODO 90° UNION COMP 69","1/4\"-3/8\""],["CODO 90° UNION COMP 69","1/4\"-1/2\""],["CODO 90° UNION COMP 69","5/16\"-1/8\""],["CODO 90° UNION COMP 69","5/16\"-1/4\""],["CODO 90° UNION COMP 69","3/8\"-1/8\""],["CODO 90° UNION COMP 69","3/8\"-1/4\""],["CODO 90° UNION COMP 69","3/8\"-3/8\""],["CODO 90° UNION COMP 69","3/8\"-1/2\""],["CODO 90° UNION COMP 69","1/2\"-1/4\""],["CODO 90° UNION COMP 69","1/2\"-3/8\""],["CODO 90° UNION COMP 69","1/2\"-1/2\""]]},{"c":"con","n":"Codo 90° niple","i":"img/codo-90-niple.webp","h":["Referencia","Medidas"],"r":[["CODO 90° NIPLE","1/8\""],["CODO 90° NIPLE","1/4\""],["CODO 90° NIPLE","3/8\""],["CODO 90° NIPLE","1/2\""]]},{"c":"con","n":"Centro para manguera","i":"img/centro-para-manguera.webp","h":["Referencia","Medidas"],"r":[["CENTRO PARA MANGUERA","3/16\""],["CENTRO PARA MANGUERA","1/4\""],["CENTRO PARA MANGUERA","5/16\""],["CENTRO PARA MANGUERA","3/8\""],["CENTRO PARA MANGUERA","1/2\""],["CENTRO PARA MANGUERA","5/8\""],["CENTRO PARA MANGUERA","3/4\""]]},{"c":"con","n":"Adaptador T macho hembra","i":"img/adaptador-t-macho-hembra.webp","h":["Referencia","Medidas"],"r":[["ADAP. T MACHO HEMBRA 127","1/4"],["ADAP. T MACHO HEMBRA 128","3/8"],["ADAP. T MACHO HEMBRA 129","1/2"]]},{"c":"con","n":"Adaptador macho–hembra","i":"img/adaptador-machohembra.webp","h":["Referencia","Medidas"],"r":[["ADAPTADOR MACHO-HEMBRA 102","1/8\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 103","1/4\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 104","1/4\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 105","3/8\"-1/8\""],["ADAPTADOR MACHO-HEMBRA 106","3/8\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 107","3/8\"-3/8\""],["ADAPTADOR MACHO-HEMBRA 108","3/8\"-1/2\""],["ADAPTADOR MACHO-HEMBRA 109","1/2\"-1/4\""],["ADAPTADOR MACHO-HEMBRA 110","1/2\"-3/8\""],["ADAPTADOR MACHO-HEMBRA 111","1/2\"-1/2\""]]},{"c":"con","n":"Adaptador de compresión M–NPT","i":"img/adaptador-de-compresion-mnpt.webp","h":["Referencia","Medidas"],"r":[["ADAP. DE COMP M-NPT 68","1/8\"-1/8\""],["ADAP. DE COMP M-NPT 69","3/16\"-1/8\""],["ADAP. DE COMP M-NPT 70","1/4\"-1/8\""],["ADAP. DE COMP M-NPT 71","1/4\"-1/4\""],["ADAP. DE COMP M-NPT 72","1/4\"-3/8\""],["ADAP. DE COMP M-NPT 73","1/4\"-1/2\""],["ADAP. DE COMP M-NPT 74","5/16\"-1/8\""],["ADAP. DE COMP M-NPT 75","5/16\"-1/4\""],["ADAP. DE COMP M-NPT 76","3/8\"-1/8\""],["ADAP. DE COMP M-NPT 77","3/8\"-1/4\""],["ADAP. DE COMP M-NPT 78","3/8\"-3/8\""],["ADAP. DE COMP M-NPT 79","3/8\"-1/2\""],["ADAP. DE COMP M-NPT 80","1/2\"-1/4\""],["ADAP. DE COMP M-NPT 81","1/2\"-3/8\""],["ADAP. DE COMP M-NPT 82","1/2\"-1/2\""],["ADAP. DE COMP M-NPT 83","5/8\"-3/8\""],["ADAP. DE COMP M-NPT 84","5/8\"-1/2\""]]},{"c":"con","n":"Adaptador de compresión H–NPT","i":"img/adaptador-de-compresion-hnpt.webp","h":["Referencia","Medidas"],"r":[["ADAP DE COMP H-NPT 66","1/8\"-1/8\""],["ADAP DE COMP H-NPT 67","3/16\"-1/8\""],["ADAP DE COMP H-NPT 68","1/4\"-1/8\""],["ADAP DE COMP H-NPT 69","1/4\"-1/4\""],["ADAP DE COMP H-NPT 70","1/4\"-3/8\""],["ADAP DE COMP H-NPT 71","1/4\"-1/2\""],["ADAP DE COMP H-NPT 72","5/16\"-1/8\""],["ADAP DE COMP H-NPT 73","5/16\"-1/4\""],["ADAP DE COMP H-NPT 74","3/8\"-1/8\""],["ADAP DE COMP H-NPT 75","3/8\"-1/4\""],["ADAP DE COMP H-NPT 76","3/8\"-3/8\""],["ADAP DE COMP H-NPT 77","3/8\"-1/2\""],["ADAP DE COMP H-NPT 78","1/2\"-1/4\""],["ADAP DE COMP H-NPT 79","1/2\"-3/8\""],["ADAP DE COMP H-NPT 80","1/2\"-1/2\""],["ADAP DE COMP H-NPT 81","5/8\"-3/8\""],["ADAP DE COMP H-NPT 82","5/8\"-1/2\""]]},{"c":"aco","n":"Acople macho giratorio R2 NPT","i":"img/acop-macho-giratorio-r2-npt.webp","h":["Referencia","Medidas"],"r":[["15611SW-04-04","1/4\"-1/4\""],["15611SW-06-06","3/8\"-3/8\""],["15611SW-08-08","1/2\"-1/2\""],["15611SW-12-12","3/4\"-3/4\""],["15611SW-16-16","1\"-1\""]]},{"c":"aco","n":"Acople macho R2 NPT","i":"img/acop-macho-r2-npt.webp","h":["Referencia","Medidas"],"r":[["15611-04-04","1/4\"-1/4\""],["15611-06-06","3/8\"-3/8\""],["15611-08-08","1/2\"-1/2\""],["15611-12-12","3/4\"-3/4\""],["15611-16-16","1\"-1\""],["15611-20-20","1 1/4\"-1 1/4\""]]},{"c":"aco","n":"Hembra Karcher","i":"img/hembra-karcher.webp","h":["Referencia","Medidas"],"r":[["20011-0422","1/4\""]]},{"c":"aco","n":"Acople hembra SAE R1-R2 recta","i":"img/acop-hembra-sae-r1-r2-recta.webp","h":["Referencia","Medidas"],"r":[["27811-06-06","3/8\"-3/8\""]]},{"c":"aco","n":"Acople hembra JIC","i":"img/acop-hembra-jic.webp","h":["Referencia","Medidas"],"r":[["26711-04-04","7/16\"-1/4\""],["26711-06-06","9/16\"-3/8\""],["26711-08-08","3/4\"-1/2\""],["26711-08-10","3/4\"-5/8\""],["26711-10-10","7/8\"-5/8\""],["26711-12-12","1 1/16\"-3/4\""],["26711-16-16","1 5/16\"-1\""],["26711-20-20","1 5/8\"-1 1/4\""],["26711-24-24","1 7/8\"-1 1/2\""]]},{"c":"aco","n":"Férula R2","i":"img/ferula-r2.webp","h":["Referencia","Medidas"],"r":[["03310-04","1/4\""],["03310-05","5/16\""],["03310-06","3/8\""],["03310-08","1/2\""],["03310-10","5/8\""],["03310-12","3/4\""],["03310-16","1\""],["03310-20","1 1/4\""],["03310-24","1 1/2\""]]},{"c":"aco","n":"Férula latón","i":"img/ferula-laton.webp","h":["Referencia","Medidas"],"r":[["FL 3/16","3/16\""],["FL 1/4","1/4\""],["FL 5/16","5/16\""],["FL 3/8","3/8\""],["FL 7/16","7/16\""],["FL 1/2","1/2\""],["FL 5/8","5/8\""],["FL 3/4","3/4\""]]},{"c":"ada","n":"Adaptador JIC–NPT macho-macho","i":"img/adap-jic-npt-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1JT-04-02SP","7/16\"-1/8\""],["1JT-04-04SP","7/16\"-1/4\""],["1JT-04-06SP","7/16\"-3/8\""],["1JT-04-08SP","7/16\"-1/2\""],["1JT-05-04SP","1/2\"-1/4\""],["1JT-06-04SP","9/16\"-1/4\""],["1JT-06-06SP","9/16\"-3/8\""],["1JT-06-08SP","9/16\"-1/2\""],["1JT-08-04SP","3/4\"-1/4\""],["1JT-08-06SP","3/4\"-3/8\""],["1JT-08-08SP","3/4\"-1/2\""],["1JT-08-12SP","3/4\"-3/4\""],["1JT-10-06SP","7/8\"-3/8\""],["1JT-10-08SP","7/8\"-1/2\""],["1JT-12-08SP","1 1/16\"-1/2\""],["1JT-12-12SP","1 1/16\"-3/4\""],["1JT-12-16SP","1 1/16\"-1\""],["1JT-16-12SP","1 5/16\"-3/4\""],["1JT-16-16SP","1 5/16\"-1\""],["1JT-16-20SP","1 5/16\"-1 1/2\""],["1JT-20-20SP","1 5/8\"-1 1/4\""]]},{"c":"ada","n":"Adaptador codo 90° JIC – O-ring","i":"img/adap-codo-90-jic-oring.webp","h":["Referencia","Medidas"],"r":[["1JO9-04-04","7/16\"-7/16\""],["1JO9-04-06","7/16\"-9/16\""],["1JO9-06-06","9/16\"-9/16\""],["1JO9-06-08","9/16\"-3/4\""],["1JO9-08-06","3/4\"-9/16\""],["1JO9-08-08","3/4\"-3/4\""],["1JO9-10-08","7/8\"-3/4\""],["1JO9-08-10","3/4\"-7/8\""],["1JO9-10-10","7/8\"-7/8\""],["1JO9-12-12","1 1/16\"-1 1/16\""],["1JO9-16-16","1 5/16\"-1 5/16\""]]},{"c":"ada","n":"Adaptador JIC macho-macho","i":"img/adaptador-jic-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1J-04-04","7/16\"-7/16\""],["1J-05-05","1/2\"-1/2\""],["1J-06-06","9/16\"-9/16\""],["1J-08-08","3/4\"-3/4\""],["1J-10-10","7/8\"-7/8\""],["1J-12-12","1 1/16\"-1 1/16\""],["1J-16-16","1 5/16\"-1 5/16\""]]},{"c":"ada","n":"Adaptador unión macho NPT","i":"","h":["Referencia","Medidas"],"r":[["1N-02-02","1/8\"-1/8\""],["1N-04-04","1/4\"-1/4\""],["1N-06-06","3/8\"-3/8\""],["1N-08-08","1/2\"-1/2\""],["1N-12-12","3/4\"-3/4\""],["1N-16-16","1\"-1\""],["1N-20-20","1 1/4\"-1 1/4\""]]},{"c":"ada","n":"Adaptador codo 90° JIC-NPT macho-macho","i":"img/adap-codo-90-jic-npt-macho-macho.webp","h":["Referencia","Medidas"],"r":[["1JT9-04-04SP","7/16\"-1/4\""],["1JT9-04-06SP","7/16\"-3/8\""],["1JT9-06-04SP","9/16\"-1/4\""],["1JT9-06-06SP","9/16\"-3/8\""],["1JT9-06-08SP","9/16\"-1/2\""],["1JT9-06-10SP","9/16\"-5/8\""],["1JT9-08-06SP","3/4\"-3/8\""],["1JT9-08-08SP","3/4\"-1/2\""],["1JT9-08-10SP","3/4\"-5/8\""],["1JT9-08-12SP","3/4\"-3/4\""],["1JT9-10-06SP","7/8\"-3/8\""],["1JT9-10-08SP","7/8\"-1/2\""],["1JT9-12-08SP","1 1/16\"-1/2\""],["1JT9-12-12SP","1 1/16\"-3/4\""],["1JT9-12-16SP","1 1/16\"-1\""],["1JT9-16-12SP","1 5/16\"-3/4\""],["1JT9-16-16SP","1 5/16\"-1\""]]},{"c":"man","n":"Manguera aire poliamida","i":"img/manguera-aire-poliamida.webp","h":["Descripción","Diámetro Externo"],"r":[["Manguera de Nylon Negra","3.20 mm (1/8\")"],["Manguera de Nylon Negra","3.98 mm (5/32\")"],["Manguera de Nylon Negra","4.83 mm (3/16\")"],["Manguera de Nylon Negra","6.35 mm (1/4\")"],["Manguera de Nylon Negra","8.00 mm (5/16\")"],["Manguera de Nylon Negra","9.52 mm (3/8\")"],["Manguera de Nylon Negra","12.7 mm (1/2\")"],["Manguera de Nylon Negra","15.9 mm (5/8\")"],["Manguera de Nylon Negra","19.05 mm (3/4\")"],["Manguera de Nylon Negra","4 mm"],["Manguera de Nylon Negra","6 mm"],["Manguera de Nylon Negra","8 mm"],["Manguera de Nylon Negra","10 mm"],["Manguera de Nylon Negra","12 mm"],["Manguera de Nylon Negra","16 mm"]]},{"c":"man","n":"Manguera aire poliuretano","i":"img/manguera-aire-poliuretano.webp","h":["Descripción","Diámetro Externo"],"r":[["Manguera Poliuretano Azul","4 mm"],["Manguera Poliuretano Azul","6 mm"],["Manguera Poliuretano Azul","8 mm"],["Manguera Poliuretano Azul","10 mm"],["Manguera Poliuretano Azul","12 mm"],["Manguera Poliuretano Azul","16 mm"],["Manguera Poliuretano Azul","6.35 mm (1/4\")"],["Manguera Poliuretano Azul","8 mm (5/16\")"],["Manguera Poliuretano Azul","9.52 mm (3/8\")"],["Manguera Poliuretano Azul","12.7 mm (1/2\")"]]},{"c":"man","n":"Manguera freno de aire SAE J1402 (DOT)","i":"img/manguera-j1402.webp","h":["Referencia","Medida"],"r":[["J1402-1/4\"","1/4\""],["J1402-3/8\"","3/8\""],["J1402-1/2\"","1/2\""]]},{"c":"man","n":"Manguera R14 teflón liso","i":"img/manguera-r14-teflon-liso.webp","h":["Referencia","Medidas"],"r":[["Manguera Teflón R14","1/4\""],["Manguera Teflón R14","5/16\""],["Manguera Teflón R14","3/8\""],["Manguera Teflón R14","1/2\""],["Manguera Teflón R14","5/8\""]]},{"c":"man","n":"Manguera surtidor de combustible","i":"img/manguera-surtidor-de-combustible.webp","h":["Referencia","Medida"],"r":[["Manguera Surtidor de Combustible","3/4\""]]},{"c":"man","n":"Manguera gemela oxiacetileno","i":"img/manguera-gemela-oxiacetileno.webp","h":["Referencia","Medida"],"r":[["Manguera Gemela Oxiacetileno","1/4\""]]},{"c":"gaz","n":"Gazas sin fin","i":"img/gazas-sin-fin.webp","h":["Referencia","Medida"],"r":[["AM-6-13","1/4\""],["AM-6-16","3/8\""],["AM-11-20","1/2\""],["AM-13-23","5/8\""],["AM-14-27","3/4\""],["AM-18-32","1\""],["AM-21-38","1-1/2\""],["AM-21-44","1-3/4\""],["AM-27-51","2\""],["AM-33-57","2-1/4\""],["AM-40-63","2-1/2\""],["AM-46-70","2-3/4\""],["AM-52-76","3\""],["AM-59-82","3-1/4\""],["AM-65-89","3-1/2\""],["AM-72-95","3-3/4\""],["AM-78-101","4\""],["AM-84-108","4-1/4\""],["AM-91-114","4-1/2\""],["AM-95-120","4-3/4\""],["AM-105-127","5\""],["AM-110-134","5-1/4\""],["AM-118-140","5-1/2\""],["AM-125-146","5-3/4\""],["AM-130-152","6\""],["AM-133-159","6-1/4\""],["AM-143-165","6-1/2\""],["AM-146-171","6-3/4\""],["AM-155-178","7\""]]},{"c":"gaz","n":"Gazas de torque (acero inoxidable)","i":"img/gazas-de-torque.webp","h":["Referencia","Diámetro de manguera","Ancho de banda"],"r":[["CT-17-32","1 1/4\"","5/8\""],["CT-23-38","1 1/2\"","5/8\""],["CT-29-44","1 3/4\"","5/8\""],["CT-44-67","2\"","5/8\""],["CT-57-79","2 1/2\"","5/8\""],["CT-70-92","2 3/4\"","5/8\""],["CT-83-105","3\"","5/8\""],["CT-95-117","4\"","5/8\""],["CT-108-130","4 1/2\"","5/8\""],["CT-121-143","5\"","5/8\""]]}];</script>
+<script>
+{
+const WA='https://wa.me/50670729739';
+const LINES=[['man','Mangueras','Aire, freno de aire, teflón, combustible y oxiacetileno'],['aco','Acoples hidráulicos','Acoples R2, JIC y férulas'],['ada','Adaptadores hidráulicos','JIC, NPT y O-ring'],['con','Conexiones de bronce','Compresión, niples, tees, codos y tapones'],['gaz','Gazas','Sin fin y de torque']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const nm=c=>LINES.find(l=>l[0]===c)[1];
+DATA.sort((a,b)=>LINES.findIndex(l=>l[0]===a.c)-LINES.findIndex(l=>l[0]===b.c));DATA.forEach((g,i)=>{g.id=i;g.t=norm([g.n,nm(g.c),...g.r.flat()].join(' '));g.s=[...new Set(g.r.map(r=>g.h[0]==='Referencia'&&g.h[1]?r[1]:r[1]||r[0]))]});
+const $=id=>document.getElementById(id);
+$('lines').innerHTML=LINES.map(([c,n,d])=>{const f=DATA.find(g=>g.c===c&&g.i);const k=DATA.filter(g=>g.c===c).length;return `<button type="button" data-c="${c}"><span class="th"><img src="${f.i}" alt="" loading="lazy"></span><b>${n}</b><span>${d}. ${k} productos</span></button>`}).join('');
+let cur='all';
+$('chips').innerHTML=[['all','Todo'],...LINES.map(l=>[l[0],l[1]])].map(([c,n])=>`<button type="button" data-c="${c}" aria-pressed="${c==='all'}">${n}</button>`).join('');
+const card=g=>{
+  const img=g.i?`<div class="th"><img src="${g.i}" alt="${esc(g.n)}" loading="lazy"></div>`:`<div class="th no"><b>${esc(g.s[0]||'')}</b></div>`;
+  const rows=g.r.map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('');
+  const msg=encodeURIComponent(`Hola Turman, quiero cotizar: ${g.n}. Medida: `);
+  return `<article class="card">${img}<span class="k">${esc(nm(g.c))}</span><h3>${esc(g.n)}</h3><div class="sz">${g.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div><details><summary>Ver ${g.r.length} referencia${g.r.length>1?'s':''}</summary><div class="scroll"><table><thead><tr>${g.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div></details><a class="q" href="${WA}?text=${msg}">Cotizar por WhatsApp</a></article>`};
+const draw=()=>{
+  const q=norm($('q').value.trim());const ws=q.split(/\s+/).filter(Boolean);
+  const list=DATA.filter(g=>(cur==='all'||g.c===cur)&&ws.every(w=>g.t.includes(w)));
+  $('grid').innerHTML=list.map(card).join('');
+  $('none').style.display=list.length?'none':'block';
+  const refs=list.reduce((a,g)=>a+g.r.length,0);
+  $('count').textContent=`${list.length} productos · ${refs} referencias`;
+};
+const pick=c=>{cur=c;document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));draw()};
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.c)});
+$('lines').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick(b.dataset.c);$('catalogo').scrollIntoView()}});
+$('q').addEventListener('input',draw);
+draw();
+$('prod').insertAdjacentHTML('beforeend',LINES.map(([c,n])=>`<optgroup label="${n}">${DATA.filter(g=>g.c===c).map(g=>`<option>${esc(g.n)}</option>`).join('')}</optgroup>`).join('')+'<option>Otro</option>');
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const t=['Hola Turman, quiero cotizar:',v('prod')&&`Producto: ${v('prod')}`,v('med')&&`Medida: ${v('med')}`,v('cant')&&`Cantidad: ${v('cant')}`,v('msg')&&`Detalle: ${v('msg')}`,`Nombre: ${v('n')}${v('emp')?' ('+v('emp')+')':''}`].filter(Boolean).join('\n');
+  $('wal').href=`${WA}?text=${encodeURIComponent(t)}`;
+  $('out').classList.add('show');
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
