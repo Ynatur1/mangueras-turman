@@ -246,7 +246,7 @@ dialog.tdl{max-width:min(980px,96vw)}
     <ul id="menu">
       <li><a href="#baterias">Baterías</a></li>
       <li><a href="#turmanflex">TurmanFlex</a></li>
-      <li><a href="#catalogo">Mangueras</a></li>
+      <li><a href="#catalogo">Conexiones</a></li>
       <li><a href="#marcas">Marcas</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
@@ -343,7 +343,7 @@ dialog.tdl{max-width:min(980px,96vw)}
   <div class="wrap">
     <div>
       <h2>Mangueras hidráulicas e industriales en La Trinidad, Alajuela</h2>
-      <p>Mangueras, acoples y adaptadores hidráulicos, conexiones de bronce y gazas para maquinaria, transporte, taller e industria. Consulte medidas y referencias en nuestro catálogo y cotice por WhatsApp.</p>
+      <p>Mangueras TurmanFlex hidráulicas, industriales, automotrices y neumáticas, más acoples, adaptadores, conexiones de bronce y gazas para maquinaria, transporte, taller e industria. Cotice por WhatsApp.</p>
       <div class="acts">
         <a class="btn bo wa" href="https://wa.me/50670729739"><svg><use href="#wa"/></svg>Cotizar por WhatsApp</a>
         <a class="btn bl" href="#turmanflex">Ver mangueras TurmanFlex</a>
@@ -354,7 +354,7 @@ dialog.tdl{max-width:min(980px,96vw)}
         <li><small>Ubicación</small>La Trinidad, Alajuela</li>
       </ul>
     </div>
-    <div class="pic"><img src="img/hero-mangueras.webp" alt="Mangueras hidráulicas Jason con conexiones prensadas" width="694" height="370"></div>
+    <div class="pic"><img src="tf/img/tf7.svg" alt="Manguera hidráulica TurmanFlex de dos trenzados de alambre de acero" width="640" height="360"></div>
   </div>
 </header>
 
@@ -381,7 +381,7 @@ dialog.tdl{max-width:min(980px,96vw)}
 <section class="band" id="catalogo">
   <div class="wrap">
     <div class="head">
-      <h2>Catálogo de mangueras y conexiones</h2>
+      <h2>Conexiones, acoples y gazas</h2>
       <p>Referencias y medidas de nuestros catálogos. Consulte disponibilidad y precio por WhatsApp.</p>
     </div>
     <div class="tools">
@@ -400,7 +400,7 @@ dialog.tdl{max-width:min(980px,96vw)}
       <h2>Marcas que trabajamos</h2>
       <p>Además de mangueras y conexiones, en Turman encuentra lubricantes, baterías y repuestos.</p>
       <ul class="bl2">
-        <li><b>Mangueras</b><span>TurmanFlex, Jason Industrial</span></li>
+        <li><b>Mangueras</b><span>TurmanFlex</span></li>
         <li><b>Lubricantes</b><span>Repsol, Mannol</span></li>
         <li><b>Repuestos</b><span>Goodyear, Falko Parts</span></li>
         <li><b>Baterías</b><span>TURMAN, Full Power</span></li>
@@ -527,11 +527,11 @@ window.TF_OPTS=`<optgroup label="Mangueras TurmanFlex">${TF.map(t=>`<option>Turm
 <script>
 {
 const WA='https://wa.me/50670729739';
-const LINES=[['man','Mangueras','Aire, freno de aire, teflón, combustible y oxiacetileno'],['aco','Acoples hidráulicos','Acoples R2, JIC y férulas'],['ada','Adaptadores hidráulicos','JIC, NPT y O-ring'],['con','Conexiones de bronce','Compresión, niples, tees, codos y tapones'],['gaz','Gazas','Sin fin y de torque']];
+const LINES=[['aco','Acoples hidráulicos','Acoples R2, JIC y férulas'],['ada','Adaptadores hidráulicos','JIC, NPT y O-ring'],['con','Conexiones de bronce','Compresión, niples, tees, codos y tapones'],['gaz','Gazas','Sin fin y de torque']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const nm=c=>LINES.find(l=>l[0]===c)[1];
-DATA.sort((a,b)=>LINES.findIndex(l=>l[0]===a.c)-LINES.findIndex(l=>l[0]===b.c));DATA.forEach((g,i)=>{g.id=i;g.t=norm([g.n,nm(g.c),...g.r.flat()].join(' '));g.s=[...new Set(g.r.map(r=>g.h[0]==='Referencia'&&g.h[1]?r[1]:r[1]||r[0]))]});
+DATA.splice(0,DATA.length,...DATA.filter(g=>g.c!=='man'));DATA.sort((a,b)=>LINES.findIndex(l=>l[0]===a.c)-LINES.findIndex(l=>l[0]===b.c));DATA.forEach((g,i)=>{g.id=i;g.t=norm([g.n,nm(g.c),...g.r.flat()].join(' '));g.s=[...new Set(g.r.map(r=>g.h[0]==='Referencia'&&g.h[1]?r[1]:r[1]||r[0]))]});
 const $=id=>document.getElementById(id);
 const nav=document.querySelector('nav'),mb=$('mb');
 const setM=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')};
