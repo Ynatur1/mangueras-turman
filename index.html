@@ -19,7 +19,7 @@
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{font-weight:900;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
 h1{font-size:clamp(36px,5.4vw,56px)}
@@ -187,7 +187,7 @@ select.so{width:auto;min-height:48px}
 .reel video{aspect-ratio:9/21;object-fit:cover}
 .reel figcaption{font-weight:700;font-size:15px;margin-top:8px}
 .posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
-.posts img{border-radius:12px;width:100%}
+.posts img{border-radius:12px;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;align-self:start}
 @media(max-width:760px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .warn{background:var(--pale);border-left:4px solid var(--or);border-radius:10px;padding:14px 18px;margin-top:24px;font-size:15px}
 .warn p{margin:0}
